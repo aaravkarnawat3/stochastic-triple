@@ -1,0 +1,21 @@
+Output CSV SHA-256 (audit-6 observation, DECISIONS D32), recorded 2026-10-08T17:02:37Z. Column 3: same/DIFF vs git commit 6e38870 (12:29:49, which committed the outputs of run 20261008_075700, path Section4/outputs/).
+aad28cfb6a057bdc2862be19aa986da83f9b8c95d347d9ed701f2584f2aa2bde  outputs/calibration_canali.csv  same
+6fffeeee44b7b2db86d93fa77a5aca432c998454a3ee3c02d2051fa405c286a4  outputs/calibration_canali_fit.csv  same
+34708a8cb9bf3a18e24210d3c93c6b435b8d7eb6f1aa69f50156de5499ebec60  outputs/calibration_summary.csv  same
+783ab757ad798062fcd0fcae7aab4951c8d88b10086c54e2588084e4c122437d  outputs/calibration_synthetic.csv  same
+83ef6ee98e54c1ab1bf34e93c440921b89c7d69675a2afbb1a1e14eab7813e7a  outputs/calibration_synthetic_target.csv  same
+80ffb03c3c4b16525f997e9f928c0f977cac19933a7817c4b492d5f6ec3872e1  outputs/canali_check.csv  same
+a6a12c73f840f9762daed45eb16d7a706943eb565b4e551422ef333ec02ed515  outputs/canali_comparison.csv  same
+2e399f9bab4e2fdebbd71887f77da8e8db840396ffb93d179fb53c1b4b518480  outputs/claims_audit.csv  DIFF (regenerated or new in run 20261008_130101)
+41c9960d8eba7b126a997107103665065334d463d5dc299687ef905a672c7fbc  outputs/cost.csv  same
+b8379ccc79ab7e9281d71ddadd465beda190d13c41b959fa08531a5cb3a036f3  outputs/diagnostics.csv  same
+9d8d2f9f59244330dc3ebc917863a550507f3094e834897b37da313ebbf80eb4  outputs/guard_audit.csv  DIFF (regenerated or new in run 20261008_130101)
+0d7b15c83c97ceffc5846e90a7814d8359cae46e138fd5fd5319cb70628f10ea  outputs/replicate_calibration.csv  same
+5959bd26ea2ed1cf6ec1e74701eef75d1b20eba9eb76777e67c6ed3625524ab9  outputs/rule_status.csv  DIFF (regenerated or new in run 20261008_130101)
+1b0861993c8089157c68c3b1a050dc680a4c5655b280a79456b69efedd703728  outputs/stage1_ratio.csv  same
+b47560412cdb3d93cf617b3b09aa43560fb665e0d54910cd8cbbd0f4eb845dbc  outputs/stage_checks.csv  same
+4601015e97a4649ba80cd856fc41fc316179194fdbd6b57c61a133ed2716d925  outputs/stage_runtime.csv  same
+acac913823d68f733a4984ffec3b63d819529f5b05fe5963d50f2673dc925a6e  outputs/t0_choice.csv  same
+cf725a732ae1ccb002a19530711f03ba291aaadac706b2df3fec036f136fc547  outputs/t0_selection.csv  same
+68f3ac6c6030fda29495fb0c7558ef6ba67fd42ddb47933a16c129798296870c  outputs/t0_window.csv  same
+a17e65f395e5dbde3db05adcfd864465f83e4b3d064a38736a19dc773770c15b  outputs/transient_vt.csv  same

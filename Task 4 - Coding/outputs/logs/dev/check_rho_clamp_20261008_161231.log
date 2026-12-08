@@ -1,0 +1,4 @@
+clamped rho = 0.95 (as run): mean 9.08310 (stored 9.0831), SE 0.05099, |Xi - 9|/SE = 1.63 -> PASS
+unclamped rho = 0.9685: mean 9.08310 (stored 9.0831), SE 0.06432, |Xi - 9|/SE = 1.29 -> PASS
+implied target-SE term 0.00667; stored SE 0.0509917
+EXIT 0

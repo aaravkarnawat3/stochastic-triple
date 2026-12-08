@@ -1,0 +1,16 @@
+run,param,true_value,start,estimate_last10_mean,se,status
+synthetic,Xi_d,9,12,9.0831,0.0509917,PASS
+synthetic,DtK_g1,0.5,0.5,0.493564,0.000190759,INFO
+synthetic,DtK_g2,0.8,0.8,0.788991,0.000125479,INFO
+synthetic,DtK_g3,11,11,11.0656,0.00769851,INFO
+synthetic,DtK_f1,0.3,0.3,0.297404,6.2748e-05,INFO
+synthetic,DtK_f2,2,2,1.96874,0.00136949,INFO
+synthetic,DtK_f3,2,2,1.99536,0.000568854,INFO
+canali,Xi_d,NaN,9,9.61051,0.0175371,INFO
+canali,DtK_g1,NaN,0.5,0.502759,0.000161816,INFO
+canali,DtK_g2,NaN,0.8,0.802953,9.64729e-05,INFO
+canali,DtK_g3,NaN,11,9.58456,0.319781,INFO
+canali,DtK_f1,NaN,0.3,0.300725,9.16225e-05,INFO
+canali,DtK_f2,NaN,2,1.98733,0.00682957,INFO
+canali,DtK_f3,NaN,2,1.96283,0.00939732,INFO
+canali,L_cm2s2_at_theta0_vs_theta_hat,1.22561e+12,NaN,4.67848e+11,NaN,INFO

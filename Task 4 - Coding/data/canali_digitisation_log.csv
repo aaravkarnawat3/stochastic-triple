@@ -1,0 +1,108 @@
+record,key,value,x_px,y_px,x_px_orig,y_px_orig,recovered,rel_err,area_px,E_Vcm,v_cms,note
+meta,source_pdf,data/canali_source/Canali_1975.pdf,,,,,,,,,,sha256=304d3a8d45f62404663059762313e79a1a8957fad15d215e6343f68e0105728f; page index 1 = journal p. 1046; embedded 300 dpi 1-bit scan
+meta,deskew_deg,0.5883,,,,,,,,,,mean of 4 frame-line angles; slopes left=-0.010496; right=-0.007981; top=0.012148; bottom=0.010445
+meta,frame_px,left=383; right=1082; top=177; bottom=1085,,,,,,,,,,deskewed
+meta,calib_E,x = -41.5020 + 212.2292*log10(E),,,,,,,,,,"least squares on labelled ticks 1e3,1e4,1e5 V/cm"
+meta,calib_v,y = 1680.5778 + -207.0111*log10(v),,,,,,,,,,labelled ticks 1e7 and 1e6 cm/s of the 300 K panel
+meta,tick_rule,|rel_err| <= 0.02,,,,,,,,,,labelled ticks PASS; minor ticks PASS
+meta,dot_extraction,"pinholes <= 10px filled, then opening disk r=3px; band 30px around Table I Eq.(1) 300 K curve",,,,,,,,,,"53 blobs in panel; 38 kept; 15 rejected; pass-B (pinhole) additions: (594.5,404.0) area 46px"
+tick_labelled,E=1e3 V/cm,1000,595.00,1085.00,601.13,1077.62,997.989,-0.00201,,,,
+tick_labelled,E=1e4 V/cm,10000,807.79,1085.00,813.90,1079.81,10040.3,+0.00403,,,,
+tick_labelled,E=1e5 V/cm,100000,1019.46,1085.00,1025.56,1081.98,99798.9,-0.00201,,,,
+tick_labelled_corner,E=1e2 V/cm at left frame,100,383.00,1085.00,389.14,1075.45,100.047,+0.00047,,,,
+label_glyph,E label 10^2,,389.00,1103.50,394.95,1094.01,,,,,,centre of printed label glyph cluster
+label_glyph,E label 10^3,,601.00,1103.00,606.94,1095.68,,,,,,centre of printed label glyph cluster
+label_glyph,E label 10^4,,812.00,1103.00,817.93,1097.85,,,,,,centre of printed label glyph cluster
+label_glyph,E label 10^5,,1024.00,1103.00,1029.92,1100.03,,,,,,centre of printed label glyph cluster
+label_glyph,v label 10^7,,364.00,228.00,378.94,218.30,,,,,,centre of printed label glyph cluster
+label_glyph,v label 10^6,,363.50,436.00,376.30,426.28,,,,,,centre of printed label glyph cluster
+tick_labelled,v=1e7 cm/s,1e+07,383.00,231.50,397.90,221.99,1e+07,-0.00000,,,,
+tick_labelled,v=1e6 cm/s,1e+06,383.00,438.51,395.77,428.99,1e+06,-0.00000,,,,
+tick_minor_check,E=2e2 V/cm,200,446.50,1085.00,452.63,1076.10,199.256,-0.00372,,,,
+tick_minor_check,E=2e3 V/cm,2000,659.50,1085.00,665.62,1078.29,2009.29,+0.00465,,,,
+tick_minor_check,E=3e2 V/cm,300,483.00,1085.00,489.13,1076.47,296.07,-0.01310,,,,
+tick_minor_check,E=3e3 V/cm,3000,696.50,1085.00,702.62,1078.67,3001.8,+0.00060,,,,
+tick_minor_check,E=3e4 V/cm,30000,908.50,1085.00,914.61,1080.84,29943.5,-0.00188,,,,
+tick_minor_check,E=4e2 V/cm,400,510.00,1085.00,516.13,1076.75,396.84,-0.00790,,,,
+tick_minor_check,E=4e3 V/cm,4000,723.00,1085.00,729.12,1078.94,4001.73,+0.00043,,,,
+tick_minor_check,E=4e4 V/cm,40000,934.53,1085.00,940.64,1081.11,39716.3,-0.00709,,,,
+tick_minor_check,E=5e2 V/cm,500,530.65,1085.00,536.78,1076.96,496.496,-0.00701,,,,
+tick_minor_check,E=5e3 V/cm,5000,743.00,1085.00,749.12,1079.14,4971.47,-0.00571,,,,
+tick_minor_check,E=5e4 V/cm,50000,955.48,1085.00,961.59,1081.32,49850.2,-0.00300,,,,
+tick_minor_check,E=6e2 V/cm,600,547.50,1085.00,553.63,1077.14,596.089,-0.00652,,,,
+tick_minor_check,E=6e3 V/cm,6000,760.50,1085.00,766.62,1079.32,6010.95,+0.00183,,,,
+tick_minor_check,E=7e2 V/cm,700,562.00,1085.00,568.13,1077.28,697.644,-0.00337,,,,
+tick_minor_check,E=7e3 V/cm,7000,774.00,1085.00,780.12,1079.46,6959.11,-0.00584,,,,
+tick_minor_check,E=7e4 V/cm,70000,986.00,1085.00,992.11,1081.64,69418.3,-0.00831,,,,
+tick_minor_check,E=8e2 V/cm,800,574.00,1085.00,580.13,1077.41,794.651,-0.00669,,,,
+tick_minor_check,E=8e3 V/cm,8000,787.50,1085.00,793.62,1079.60,8056.83,+0.00710,,,,
+tick_minor_check,E=8e4 V/cm,80000,998.50,1085.00,1004.60,1081.77,79501,-0.00624,,,,
+tick_minor_check,E=9e2 V/cm,900,584.54,1085.00,590.67,1077.52,890.907,-0.01010,,,,
+tick_minor_check,E=9e3 V/cm,9000,798.00,1085.00,804.12,1079.71,9028.99,+0.00322,,,,
+tick_minor_check,E=9e4 V/cm,90000,1009.53,1085.00,1015.64,1081.88,89610.8,-0.00432,,,,
+tick_minor_check,v=2e6 cm/s,2e+06,383.00,375.50,396.42,365.98,2.01551e+06,+0.00776,,,,
+tick_minor_check,v=3e6 cm/s,3e+06,383.00,340.00,396.79,330.49,2.99139e+06,-0.00287,,,,
+tick_minor_check,v=4e6 cm/s,4e+06,383.00,313.50,397.06,303.99,4.01685e+06,+0.00421,,,,
+tick_minor_check,v=5e5 cm/s,500000,383.00,502.50,395.12,492.98,490785,-0.01843,,,,
+tick_minor_check,v=5e6 cm/s,5e+06,383.00,293.52,397.26,284.01,5.01631e+06,+0.00326,,,,
+tick_minor_check,v=6e5 cm/s,600000,383.00,484.50,395.30,474.98,599575,-0.00071,,,,
+tick_minor_check,v=6e6 cm/s,6e+06,383.00,277.00,397.43,267.49,6.02844e+06,+0.00474,,,,
+tick_minor_check,v=7e5 cm/s,700000,383.00,470.54,395.45,461.02,700304,+0.00043,,,,
+tick_minor_check,v=7e6 cm/s,7e+06,383.00,263.00,397.58,253.49,7.04424e+06,+0.00632,,,,
+tick_minor_check,v=8e5 cm/s,800000,383.00,458.00,395.57,448.48,805111,+0.00639,,,,
+tick_minor_check,v=8e6 cm/s,8e+06,383.00,251.53,397.69,242.02,8.0025e+06,+0.00031,,,,
+tick_minor_check,v=9e5 cm/s,900000,383.00,448.50,395.67,438.98,894844,-0.00573,,,,
+tick_minor_check,v=9e6 cm/s,9e+06,383.00,241.00,397.80,231.49,8.99723e+06,-0.00031,,,,
+point,C01,,498.00,501.50,510.12,493.16,,,36,348.4,4.963e+05,offset from Eq.(1) curve +0.3px
+point,C02,,510.22,488.00,522.48,479.78,,,46,397.8,5.767e+05,offset from Eq.(1) curve -1.6px
+point,C03,,523.00,479.50,535.35,471.42,,,36,457,6.339e+05,offset from Eq.(1) curve +2.1px
+point,C04,,529.71,468.00,542.17,459.99,,,55,491.5,7.204e+05,offset from Eq.(1) curve -3.0px
+point,C05,,538.00,463.00,550.52,455.07,,,29,537.7,7.616e+05,offset from Eq.(1) curve -0.2px
+point,C06,,550.34,455.66,562.93,447.86,,,41,614.8,8.264e+05,offset from Eq.(1) curve +4.1px
+point,C07,,554.85,444.85,567.55,437.09,,,52,645.5,9.32e+05,offset from Eq.(1) curve -2.5px
+point,C08,,563.66,440.66,576.40,432.99,,,41,710.3,9.764e+05,offset from Eq.(1) curve +1.5px
+point,C09,,568.00,432.00,580.83,424.38,,,55,744.6,1.075e+06,offset from Eq.(1) curve -3.1px
+point,C10,,575.37,426.84,588.25,419.29,,,49,806.5,1.139e+06,offset from Eq.(1) curve -1.5px
+point,C11,,589.69,412.31,602.72,404.92,,,54,942.1,1.338e+06,offset from Eq.(1) curve -2.9px
+point,C12,,594.50,404.00,607.62,396.65,,,46,992.6,1.468e+06,offset from Eq.(1) curve -6.8px
+point,C13,,606.22,399.00,619.39,391.78,,,46,1127,1.552e+06,offset from Eq.(1) curve -1.2px
+point,C14,,618.20,385.02,631.51,377.92,,,50,1284,1.813e+06,offset from Eq.(1) curve -4.6px
+point,C15,,632.50,375.00,645.91,368.05,,,46,1499,2.027e+06,offset from Eq.(1) curve -2.1px
+point,C16,,640.00,365.50,653.51,358.62,,,36,1626,2.253e+06,offset from Eq.(1) curve -5.2px
+point,C17,,652.50,354.50,666.12,347.75,,,44,1862,2.546e+06,offset from Eq.(1) curve -5.6px
+point,C18,,668.23,346.79,681.94,340.20,,,47,2209,2.774e+06,offset from Eq.(1) curve -0.5px
+point,C19,,675.00,336.00,688.81,329.48,,,29,2377,3.127e+06,offset from Eq.(1) curve -5.9px
+point,C20,,695.00,323.71,708.94,317.40,,,55,2953,3.586e+06,offset from Eq.(1) curve -2.8px
+point,C21,,718.50,309.50,732.58,303.43,,,44,3811,4.2e+06,offset from Eq.(1) curve -0.3px
+point,C22,,729.00,302.00,743.16,296.04,,,43,4271,4.565e+06,offset from Eq.(1) curve -0.8px
+point,C23,,739.29,299.00,753.48,293.15,,,55,4775,4.72e+06,offset from Eq.(1) curve +2.7px
+point,C24,,746.87,291.66,761.13,285.89,,,53,5185,5.121e+06,offset from Eq.(1) curve -0.0px
+point,C25,,759.50,288.00,773.80,282.35,,,46,5946,5.334e+06,offset from Eq.(1) curve +3.5px
+point,C26,,774.66,283.66,789.00,278.17,,,41,7009,5.598e+06,offset from Eq.(1) curve +7.1px
+point,C27,,786.34,273.66,800.79,268.29,,,41,7956,6.257e+06,offset from Eq.(1) curve +2.7px
+point,C28,,805.16,265.34,819.69,260.16,,,56,9758,6.863e+06,offset from Eq.(1) curve +2.4px
+point,C29,,822.80,258.28,837.40,253.28,,,54,1.182e+04,7.424e+06,offset from Eq.(1) curve +1.8px
+point,C30,,836.50,252.50,851.16,247.65,,,44,1.371e+04,7.917e+06,offset from Eq.(1) curve +0.3px
+point,C31,,854.50,246.50,869.22,241.83,,,44,1.667e+04,8.463e+06,offset from Eq.(1) curve -0.8px
+point,C32,,870.00,246.50,884.72,241.99,,,36,1.972e+04,8.463e+06,offset from Eq.(1) curve +2.7px
+point,C33,,886.34,237.66,901.15,233.32,,,41,2.354e+04,9.338e+06,offset from Eq.(1) curve -3.0px
+point,C34,,898.00,236.00,912.83,231.78,,,43,2.672e+04,9.512e+06,offset from Eq.(1) curve -2.8px
+point,C35,,920.00,236.00,934.83,232.01,,,43,3.392e+04,9.512e+06,offset from Eq.(1) curve +0.2px
+point,C36,,933.00,238.50,947.80,234.64,,,36,3.906e+04,9.251e+06,offset from Eq.(1) curve +4.0px
+point,C37,,953.66,232.66,968.52,229.01,,,41,4.887e+04,9.872e+06,offset from Eq.(1) curve -0.0px
+point,C38,,971.00,232.00,985.86,228.53,,,29,5.899e+04,9.945e+06,offset from Eq.(1) curve +0.5px
+rejected_blob,,,565.00,394.00,578.22,386.35,,,29,720.7,1.641e+06,offset -43.9px (other curve or text)
+rejected_blob,,,970.50,454.50,983.08,451.01,,,38,5.867e+04,8.371e+05,offset +223.0px (other curve or text)
+rejected_blob,,,953.50,457.00,966.05,453.34,,,36,4.879e+04,8.141e+05,offset +224.3px (other curve or text)
+rejected_blob,,,944.50,460.50,957.02,456.74,,,44,4.425e+04,7.83e+05,offset +227.1px (other curve or text)
+rejected_blob,,,920.00,461.00,932.52,456.99,,,29,3.392e+04,7.787e+05,offset +225.2px (other curve or text)
+rejected_blob,,,934.00,462.00,946.50,458.14,,,43,3.949e+04,7.701e+05,offset +227.6px (other curve or text)
+rejected_blob,,,906.17,466.44,918.63,462.29,,,48,2.919e+04,7.33e+05,offset +228.9px (other curve or text)
+rejected_blob,,,889.85,469.85,902.27,465.53,,,52,2.446e+04,7.057e+05,offset +229.8px (other curve or text)
+rejected_blob,,,859.16,477.37,871.51,472.74,,,49,1.753e+04,6.491e+05,offset +231.2px (other curve or text)
+rejected_blob,,,870.00,478.50,882.34,473.98,,,36,1.972e+04,6.41e+05,offset +234.7px (other curve or text)
+rejected_blob,,,844.00,486.00,856.26,481.21,,,29,1.487e+04,5.897e+05,offset +236.0px (other curve or text)
+rejected_blob,,,822.50,491.50,834.71,486.49,,,54,1.178e+04,5.547e+05,offset +234.9px (other curve or text)
+rejected_blob,,,804.50,498.00,816.64,492.81,,,36,9689,5.16e+05,offset +234.8px (other curve or text)
+rejected_blob,,,787.22,504.00,799.30,498.63,,,46,8032,4.827e+05,offset +233.4px (other curve or text)
+rejected_blob,,,773.50,511.00,785.51,505.49,,,36,6921,4.465e+05,offset +233.9px (other curve or text)

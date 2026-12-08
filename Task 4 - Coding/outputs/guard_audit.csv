@@ -1,0 +1,177 @@
+group,stage,E_Vcm,estimator,rep,N,seed,viol_total,viol_replay,cap_total,reproduction,status
+stage,i,1000,score_rb,0,100000,17272045606504855389,0,0,0,max rel diff vs stage_checks.csv score/rb/v: 1.3e-06,PASS
+stage,i,1000,flip,0,100000,10914078132362725334,0,0,0,max rel diff vs stage_checks.csv flip: 1.5e-06,PASS
+stage,i,1000,insert,0,100000,4216290078975935293,0,0,0,max rel diff vs stage_checks.csv insert: 1.3e-06,PASS
+stage,i,3000,score_rb,0,100000,11993543996971702373,0,0,0,max rel diff vs stage_checks.csv score/rb/v: 1.9e-06,PASS
+stage,i,3000,flip,0,100000,5648440910077099860,0,0,0,max rel diff vs stage_checks.csv flip: 6.3e-07,PASS
+stage,i,3000,insert,0,100000,4642283373686264118,0,0,0,max rel diff vs stage_checks.csv insert: 1.2e-06,PASS
+stage,i,10000,score_rb,0,100000,18083115372302740912,0,0,0,max rel diff vs stage_checks.csv score/rb/v: 2.1e-06,PASS
+stage,i,10000,flip,0,100000,647047089817173783,0,0,0,max rel diff vs stage_checks.csv flip: 9.0e-07,PASS
+stage,i,10000,insert,0,100000,14769986683625544919,0,0,0,max rel diff vs stage_checks.csv insert: 5.4e-08,PASS
+stage,ii,1000,score_rb,0,100000,10723748477094584022,0,0,0,max rel diff vs stage_checks.csv score/rb/v: 3.0e-06,PASS
+stage,ii,1000,flip,0,100000,1080265066815943908,0,0,0,max rel diff vs stage_checks.csv flip: 1.1e-06,PASS
+stage,ii,1000,insert,0,100000,4410450667920321657,0,0,0,max rel diff vs stage_checks.csv insert: 1.1e-06,PASS
+stage,ii,10000,score_rb,0,100000,18267678547216463851,0,0,0,max rel diff vs stage_checks.csv score/rb/v: 8.6e-07,PASS
+stage,ii,10000,flip,0,100000,13857617404436510082,0,0,0,max rel diff vs stage_checks.csv flip: 3.2e-06,PASS
+stage,ii,10000,insert,0,100000,1160138295348011613,0,0,0,max rel diff vs stage_checks.csv insert: 5.9e-07,PASS
+stage,ii,50000,score_rb,0,100000,18209524563348242177,0,0,0,max rel diff vs stage_checks.csv score/rb/v: 9.0e-07,PASS
+stage,ii,50000,flip,0,100000,9501780129623126385,0,0,0,max rel diff vs stage_checks.csv flip: 1.5e-06,PASS
+stage,ii,50000,insert,0,100000,16747547391629013340,0,0,0,max rel diff vs stage_checks.csv insert: 6.6e-07,PASS
+stage,iii,1000,score_rb,0,100000,3296054117440635873,0,0,0,max rel diff vs stage_checks.csv score/rb/v: 3.3e-06,PASS
+stage,iii,1000,flip,0,100000,17424216660872102666,0,0,0,max rel diff vs stage_checks.csv flip: 3.9e-06,PASS
+stage,iii,1000,insert,0,100000,414256087211088565,0,0,0,max rel diff vs stage_checks.csv insert: 3.0e-06,PASS
+stage,iii,10000,score_rb,0,100000,473426889244073309,0,0,0,max rel diff vs stage_checks.csv score/rb/v: 1.9e-06,PASS
+stage,iii,10000,flip,0,100000,18048728555722715967,0,0,0,max rel diff vs stage_checks.csv flip: 1.7e-06,PASS
+stage,iii,10000,insert,0,100000,12497882431101105564,0,0,0,max rel diff vs stage_checks.csv insert: 2.6e-06,PASS
+stage,iii,50000,score_rb,0,100000,3215865518294666275,0,0,0,max rel diff vs stage_checks.csv score/rb/v: 2.9e-06,PASS
+stage,iii,50000,flip,0,100000,3313117116460172089,0,0,0,max rel diff vs stage_checks.csv flip: 3.6e-06,PASS
+stage,iii,50000,insert,0,100000,5398972286252800429,0,0,0,max rel diff vs stage_checks.csv insert: 1.8e-06,PASS
+cost,iii,1000,score,1,20000,10376821227707540462,0,0,0,timing run (no stored estimate),PASS
+cost,iii,1000,rb,1,20000,15754376552457438134,0,0,0,timing run (no stored estimate),PASS
+cost,iii,1000,flip,1,20000,10265602405350749724,0,0,0,timing run (no stored estimate),PASS
+cost,iii,1000,insert,1,20000,8627594082629215953,0,0,0,timing run (no stored estimate),PASS
+cost,iii,1000,fd_h05,1,20000,13046723551588990548,0,0,0,timing run (no stored estimate),PASS
+cost,iii,1000,score,2,20000,9045572998439705245,0,0,0,timing run (no stored estimate),PASS
+cost,iii,1000,rb,2,20000,7999712039623264063,0,0,0,timing run (no stored estimate),PASS
+cost,iii,1000,flip,2,20000,8791339352540932465,0,0,0,timing run (no stored estimate),PASS
+cost,iii,1000,insert,2,20000,15803895760287599940,0,0,0,timing run (no stored estimate),PASS
+cost,iii,1000,fd_h05,2,20000,9914721592161337473,0,0,0,timing run (no stored estimate),PASS
+cost,iii,1000,score,3,20000,12407094143983483857,0,0,0,timing run (no stored estimate),PASS
+cost,iii,1000,rb,3,20000,8262214482743917969,0,0,0,timing run (no stored estimate),PASS
+cost,iii,1000,flip,3,20000,14032327943474034893,0,0,0,timing run (no stored estimate),PASS
+cost,iii,1000,insert,3,20000,3125926579406775130,0,0,0,timing run (no stored estimate),PASS
+cost,iii,1000,fd_h05,3,20000,1052760513744443712,0,0,0,timing run (no stored estimate),PASS
+cost,iii,10000,score,1,20000,8022710285401911639,0,0,0,timing run (no stored estimate),PASS
+cost,iii,10000,rb,1,20000,2865099758693980781,0,0,0,timing run (no stored estimate),PASS
+cost,iii,10000,flip,1,20000,15874314664078140229,0,0,0,timing run (no stored estimate),PASS
+cost,iii,10000,insert,1,20000,4858507028037046656,0,0,0,timing run (no stored estimate),PASS
+cost,iii,10000,fd_h05,1,20000,14641961427522565448,0,0,0,timing run (no stored estimate),PASS
+cost,iii,10000,score,2,20000,5199991102541966581,0,0,0,timing run (no stored estimate),PASS
+cost,iii,10000,rb,2,20000,6818607673820886577,0,0,0,timing run (no stored estimate),PASS
+cost,iii,10000,flip,2,20000,5026324618291708204,0,0,0,timing run (no stored estimate),PASS
+cost,iii,10000,insert,2,20000,7664899187821993788,0,0,0,timing run (no stored estimate),PASS
+cost,iii,10000,fd_h05,2,20000,3081163269752344711,0,0,0,timing run (no stored estimate),PASS
+cost,iii,10000,score,3,20000,1524388715848168567,0,0,0,timing run (no stored estimate),PASS
+cost,iii,10000,rb,3,20000,5454000882696479363,0,0,0,timing run (no stored estimate),PASS
+cost,iii,10000,flip,3,20000,14725202034965885906,0,0,0,timing run (no stored estimate),PASS
+cost,iii,10000,insert,3,20000,8107667735798566053,0,0,0,timing run (no stored estimate),PASS
+cost,iii,10000,fd_h05,3,20000,3313802267096423223,0,0,0,timing run (no stored estimate),PASS
+cost,iii,50000,score,1,20000,3502696116149809259,0,0,0,timing run (no stored estimate),PASS
+cost,iii,50000,rb,1,20000,17657931002707367095,0,0,0,timing run (no stored estimate),PASS
+cost,iii,50000,flip,1,20000,8193162886986422747,0,0,0,timing run (no stored estimate),PASS
+cost,iii,50000,insert,1,20000,5138536521808273555,0,0,0,timing run (no stored estimate),PASS
+cost,iii,50000,fd_h05,1,20000,5931520185907614815,0,0,0,timing run (no stored estimate),PASS
+cost,iii,50000,score,2,20000,13102144528938151427,0,0,0,timing run (no stored estimate),PASS
+cost,iii,50000,rb,2,20000,8976179247639115530,0,0,0,timing run (no stored estimate),PASS
+cost,iii,50000,flip,2,20000,11026697721974832505,0,0,0,timing run (no stored estimate),PASS
+cost,iii,50000,insert,2,20000,11005057746446159251,0,0,0,timing run (no stored estimate),PASS
+cost,iii,50000,fd_h05,2,20000,16706905048490552776,0,0,0,timing run (no stored estimate),PASS
+cost,iii,50000,score,3,20000,16385214895436104213,0,0,0,timing run (no stored estimate),PASS
+cost,iii,50000,rb,3,20000,7142974334012031045,0,0,0,timing run (no stored estimate),PASS
+cost,iii,50000,flip,3,20000,7796527460703563281,0,0,0,timing run (no stored estimate),PASS
+cost,iii,50000,insert,3,20000,7598659378899136494,0,0,0,timing run (no stored estimate),PASS
+cost,iii,50000,fd_h05,3,20000,1602797832157050468,0,0,0,timing run (no stored estimate),PASS
+replicate,iii,10000,rb,1,10000,5344114014832921773,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,flip,1,10000,13151794932665572169,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,insert,1,10000,504131828448116995,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,fd_h05,1,10000,17673602236089369173,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,rb,2,10000,12725624348645028829,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,flip,2,10000,18181532851598874621,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,insert,2,10000,15812613449904892383,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,fd_h05,2,10000,11028916253178913699,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,rb,3,10000,6788917643678481885,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,flip,3,10000,8192059119709959441,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,insert,3,10000,15782926315695478011,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,fd_h05,3,10000,4433090748613727711,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,rb,4,10000,11099410801143692886,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,flip,4,10000,12980063180071010303,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,insert,4,10000,8932684416267320738,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,fd_h05,4,10000,670821514048000631,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,rb,5,10000,327890470924057864,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,flip,5,10000,7914302087399662835,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,insert,5,10000,10182474753562184340,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,fd_h05,5,10000,10729630547781507845,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,rb,6,10000,12059539778878126228,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,flip,6,10000,17838602471405086431,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,insert,6,10000,10526112715331876329,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,fd_h05,6,10000,10782661985927029999,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,rb,7,10000,11449914349106055997,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,flip,7,10000,14748206269398039976,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,insert,7,10000,4142997881579762235,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,fd_h05,7,10000,14661333212959432442,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,rb,8,10000,7240562202874526264,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,flip,8,10000,7709405705734052720,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,insert,8,10000,5721535949845824650,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,fd_h05,8,10000,2056676888811889544,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,rb,9,10000,12876642876982422043,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,flip,9,10000,7056935920776597761,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,insert,9,10000,651978956987169651,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,fd_h05,9,10000,15436342494343201707,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,rb,10,10000,14840249345383919993,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,flip,10,10000,7247927395570160826,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,insert,10,10000,7282659833815507641,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,fd_h05,10,10000,15303586386233360462,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,rb,11,10000,11026361534020710385,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,flip,11,10000,7431938807447637294,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,insert,11,10000,1463429553566750069,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,fd_h05,11,10000,14536625789940432862,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,rb,12,10000,15990204201606642209,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,flip,12,10000,8556040096922506357,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,insert,12,10000,7729889783894986625,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,fd_h05,12,10000,17193421125274716407,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,rb,13,10000,6619696923742872208,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,flip,13,10000,13664440671567557774,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,insert,13,10000,13419876955304823967,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,fd_h05,13,10000,11311979319907922064,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,rb,14,10000,7417318649840044068,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,flip,14,10000,7192418914912356893,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,insert,14,10000,4118936455315812102,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,fd_h05,14,10000,15475788540746473091,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,rb,15,10000,15338875043857309733,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,flip,15,10000,5988756622710351308,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,insert,15,10000,3681273519851721911,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,fd_h05,15,10000,15260801593277437548,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,rb,16,10000,2374365713201355380,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,flip,16,10000,394415273804490552,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,insert,16,10000,4858507035645899045,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,fd_h05,16,10000,9497271756761249121,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,rb,17,10000,18282974241718136792,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,flip,17,10000,2781640047986507525,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,insert,17,10000,16643096275588357959,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,fd_h05,17,10000,13695732903742472387,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,rb,18,10000,8564977188578822409,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,flip,18,10000,15867304492323971557,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,insert,18,10000,16918691233483945727,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,fd_h05,18,10000,16921094324875412863,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,rb,19,10000,14225694260318591053,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,flip,19,10000,7666651935924771566,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,insert,19,10000,17312555545360412643,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,fd_h05,19,10000,1897712810996636118,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,rb,20,10000,14592750822372451227,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,flip,20,10000,8367072465506683790,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,insert,20,10000,15654324860483558897,0,0,0,replicate (aggregates only stored),PASS
+replicate,iii,10000,fd_h05,20,10000,13087842337738555690,0,0,0,replicate (aggregates only stored),PASS
+calibration,cal,1000,target,0,200000,12156168967021445024,0,0,0,rel diff vs calibration_synthetic_target.csv v: 3.8e-07,PASS
+calibration,cal,5000,target,0,200000,10547738017128502134,0,0,0,rel diff vs calibration_synthetic_target.csv v: 4.8e-07,PASS
+calibration,cal,10000,target,0,200000,10310862603983596981,0,0,0,rel diff vs calibration_synthetic_target.csv v: 4.6e-07,PASS
+calibration,cal,50000,target,0,200000,8312795804498842819,0,0,0,rel diff vs calibration_synthetic_target.csv v: 2.9e-06,PASS
+calibration,cal,1000,se_check,0,10000,4764614548892513606,0,0,0,θ from calibration_summary.csv (6 s.f.),PASS
+calibration,cal,5000,se_check,0,10000,14571358172021315528,0,0,0,θ from calibration_summary.csv (6 s.f.),PASS
+calibration,cal,10000,se_check,0,10000,5221280523488696968,0,0,0,θ from calibration_summary.csv (6 s.f.),PASS
+calibration,cal,50000,se_check,0,10000,3210164281446398778,0,0,0,θ from calibration_summary.csv (6 s.f.),PASS
+calibration,cal,348.4,final_theta_hat,0,50000,15675585893419234671,0,0,0,θ̂ from calibration_summary.csv (6 s.f.),PASS
+calibration,cal,348.4,final_theta0,0,50000,14111385550221012855,0,0,0,rel diff vs calibration_canali_fit.csv sim_v_theta0: 4.6e-07,PASS
+calibration,cal,614.8,final_theta_hat,0,50000,12594652196179932604,0,0,0,θ̂ from calibration_summary.csv (6 s.f.),PASS
+calibration,cal,614.8,final_theta0,0,50000,11655225438536079968,0,0,0,rel diff vs calibration_canali_fit.csv sim_v_theta0: 1.1e-08,PASS
+calibration,cal,942.1,final_theta_hat,0,50000,10789984194909547408,0,0,0,θ̂ from calibration_summary.csv (6 s.f.),PASS
+calibration,cal,942.1,final_theta0,0,50000,1049241164099836403,0,0,0,rel diff vs calibration_canali_fit.csv sim_v_theta0: 1.9e-06,PASS
+calibration,cal,1626,final_theta_hat,0,50000,18328041592027849780,0,0,0,θ̂ from calibration_summary.csv (6 s.f.),PASS
+calibration,cal,1626,final_theta0,0,50000,9979665917705427897,0,0,0,rel diff vs calibration_canali_fit.csv sim_v_theta0: 6.7e-07,PASS
+calibration,cal,3811,final_theta_hat,0,50000,4706301746105179133,0,0,0,θ̂ from calibration_summary.csv (6 s.f.),PASS
+calibration,cal,3811,final_theta0,0,50000,6814101813094261057,0,0,0,rel diff vs calibration_canali_fit.csv sim_v_theta0: 2.0e-07,PASS
+calibration,cal,7009,final_theta_hat,0,50000,4132666188926753795,0,0,0,θ̂ from calibration_summary.csv (6 s.f.),PASS
+calibration,cal,7009,final_theta0,0,50000,17055211336040018623,0,0,0,rel diff vs calibration_canali_fit.csv sim_v_theta0: 3.2e-07,PASS
+calibration,cal,16670,final_theta_hat,0,50000,6686427761875037943,0,0,0,θ̂ from calibration_summary.csv (6 s.f.),PASS
+calibration,cal,16670,final_theta0,0,50000,3875163478554505167,0,0,0,rel diff vs calibration_canali_fit.csv sim_v_theta0: 4.2e-07,PASS
+calibration,cal,39060,final_theta_hat,0,50000,7703106519132170767,0,0,0,θ̂ from calibration_summary.csv (6 s.f.),PASS
+calibration,cal,39060,final_theta0,0,50000,5788951200502147861,0,0,0,rel diff vs calibration_canali_fit.csv sim_v_theta0: 2.4e-06,PASS

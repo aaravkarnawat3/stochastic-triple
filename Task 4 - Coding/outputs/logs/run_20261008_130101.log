@@ -1,0 +1,280 @@
+== Section 4 run 20261008_130101 | steps: guard finalize audit ==
+Julia 1.13.0 | threads 4 | Linux x86_64-conda-linux-gnu | 2026-10-08T13:01:01.816
+  S4_N = (default)
+  S4_N_TRANSIENT = (default)
+  S4_N_CANALI = (default)
+  S4_N_BENCH = (default)
+  S4_N_REP = (default)
+  S4_R_REP = (default)
+  S4_N_RATIO = (default)
+  S4_CAL_ITERS = (default)
+  S4_CAL_LR = (default)
+  S4_CAL_N = (default)
+  S4_CAL_NTARGET = (default)
+  S4_CAL_NFINAL = (default)
+Run-start SHA-256 manifest (/home/user/IRIS-CODE/Task 4 - Coding/outputs/logs/manifest_20261008_130101.txt):
+  outputs/PREREGISTERED_RULES.md          d39e5b923430a35a9558e01b0aa47776a153f9a684042637abd57249500e7a63
+  code/Project.toml                       90f9141dbce5ffd1f55eed6a21bac60d7af250519734ac0b0f00c2d7916cbc1e
+  code/Manifest.toml                      96c95607724cfe9543a988aa6e5ce01a0b776b7e71dbe50f954ea19e95f74a6f
+  data/canali_300K.csv                    a9c45ab20a92a477a1a6e213f9df89a2384ad8abbbdbc1d00313790603edeb56
+  data/canali_digitisation_log.csv        c888898227f27f121ad581d736a8ed2d7fb25056ad2caf8e068c0e4fc39ded17
+  data/canali_source/Canali_1975.pdf      304d3a8d45f62404663059762313e79a1a8957fad15d215e6343f68e0105728f
+  code/audit_claims.jl                    2007116874ec9ea0523b7f3b8d6b3dfbf6dbb13695499f9a87f7688487f28582
+  code/calibrate.jl                       646fc07d0b7cd3c20649875c12d3727756dbeb7c08acacddf3b951d88e701e38
+  code/calibrate_run.jl                   fb322ef8d4cf4a4748eaaf9c73c2d3d1799480af5ed0eeec969b50b85ed488f0
+  code/diag_triple_variance.jl            f8e24fa13635a178ce1976ebe5ae30f89d6986604ec06cc2a58649ed20682972
+  code/digitise_canali.py                 74807fc665cfa23f4ed0993b6e6c3d5322cab1a67271b32f0026a896f19438bc
+  code/finalize.jl                        1d179bcfccbb8cb04714d28510e64323bd4ec7fe00eab7a2bf00a5d96fa1d767
+  code/guard_audit.jl                     f6442f66454970519d8f43ad69d9958694bfa43e9e9af12a77beb45d7181ea95
+  code/infra.jl                           c138a6264619fe5766da7d62566004e677f1ee50bcdbe185f7847f628d6d4f51
+  code/make_figures.py                    9fcdce945ca5dcdc7f94daae35b7c8c239a1c688f756157e4e60fb1f89969d10
+  code/run_stages.jl                      9a7ecf502b9b9215a9efd760a13d1ed1eb64c1a0716b5610fd473326d91290a5
+  code/section4.jl                        4d8ad539022efa3e41f6243569afec840df322701df09f19d55b4acaf466425f
+  code/targets.jl                         2de2d903fbbc0c34380405a1399a5268dd780fb7430350bf8bdccc9cac4b5c28
+  code/toys.jl                            fc16477858fe587cc6e1d1f072aaaff64db10ccb6f0f01b96a0deb576ff4c5e1
+  code/transient_vt.jl                    8608dc5b6cf29441665eaaefad02525706f5bcef2c2639bcce90daf162618254
+  code/test/runtests.jl                   4c3bbc44fbf980e23ee715cefc4db8df085d0fadbf1d9cf19b3b14f94f3a69db
+
+== step: guard (Thu Oct  8 13:01:02 UTC 2026) ==
+Guard audit: T0 = 16.0 ps, T = 24.0 ps, threads 4
+  stage       i   E 1000   score_rb rep  0: viol 0 (replay 0) cap 0 | max rel diff vs stage_checks.csv score/rb/v: 1.3e-06
+  stage       i   E 1000   flip    rep  0: viol 0 (replay 0) cap 0 | max rel diff vs stage_checks.csv flip: 1.5e-06
+  stage       i   E 1000   insert  rep  0: viol 0 (replay 0) cap 0 | max rel diff vs stage_checks.csv insert: 1.3e-06
+  stage       i   E 3000   score_rb rep  0: viol 0 (replay 0) cap 0 | max rel diff vs stage_checks.csv score/rb/v: 1.9e-06
+  stage       i   E 3000   flip    rep  0: viol 0 (replay 0) cap 0 | max rel diff vs stage_checks.csv flip: 6.3e-07
+  stage       i   E 3000   insert  rep  0: viol 0 (replay 0) cap 0 | max rel diff vs stage_checks.csv insert: 1.2e-06
+  stage       i   E 10000  score_rb rep  0: viol 0 (replay 0) cap 0 | max rel diff vs stage_checks.csv score/rb/v: 2.1e-06
+  stage       i   E 10000  flip    rep  0: viol 0 (replay 0) cap 0 | max rel diff vs stage_checks.csv flip: 9.0e-07
+  stage       i   E 10000  insert  rep  0: viol 0 (replay 0) cap 0 | max rel diff vs stage_checks.csv insert: 5.4e-08
+  stage       ii  E 1000   score_rb rep  0: viol 0 (replay 0) cap 0 | max rel diff vs stage_checks.csv score/rb/v: 3.0e-06
+  stage       ii  E 1000   flip    rep  0: viol 0 (replay 0) cap 0 | max rel diff vs stage_checks.csv flip: 1.1e-06
+  stage       ii  E 1000   insert  rep  0: viol 0 (replay 0) cap 0 | max rel diff vs stage_checks.csv insert: 1.1e-06
+  stage       ii  E 10000  score_rb rep  0: viol 0 (replay 0) cap 0 | max rel diff vs stage_checks.csv score/rb/v: 8.6e-07
+  stage       ii  E 10000  flip    rep  0: viol 0 (replay 0) cap 0 | max rel diff vs stage_checks.csv flip: 3.2e-06
+  stage       ii  E 10000  insert  rep  0: viol 0 (replay 0) cap 0 | max rel diff vs stage_checks.csv insert: 5.9e-07
+  stage       ii  E 50000  score_rb rep  0: viol 0 (replay 0) cap 0 | max rel diff vs stage_checks.csv score/rb/v: 9.0e-07
+  stage       ii  E 50000  flip    rep  0: viol 0 (replay 0) cap 0 | max rel diff vs stage_checks.csv flip: 1.5e-06
+  stage       ii  E 50000  insert  rep  0: viol 0 (replay 0) cap 0 | max rel diff vs stage_checks.csv insert: 6.6e-07
+  stage       iii E 1000   score_rb rep  0: viol 0 (replay 0) cap 0 | max rel diff vs stage_checks.csv score/rb/v: 3.3e-06
+  stage       iii E 1000   flip    rep  0: viol 0 (replay 0) cap 0 | max rel diff vs stage_checks.csv flip: 3.9e-06
+  stage       iii E 1000   insert  rep  0: viol 0 (replay 0) cap 0 | max rel diff vs stage_checks.csv insert: 3.0e-06
+  stage       iii E 10000  score_rb rep  0: viol 0 (replay 0) cap 0 | max rel diff vs stage_checks.csv score/rb/v: 1.9e-06
+  stage       iii E 10000  flip    rep  0: viol 0 (replay 0) cap 0 | max rel diff vs stage_checks.csv flip: 1.7e-06
+  stage       iii E 10000  insert  rep  0: viol 0 (replay 0) cap 0 | max rel diff vs stage_checks.csv insert: 2.6e-06
+  stage       iii E 50000  score_rb rep  0: viol 0 (replay 0) cap 0 | max rel diff vs stage_checks.csv score/rb/v: 2.9e-06
+  stage       iii E 50000  flip    rep  0: viol 0 (replay 0) cap 0 | max rel diff vs stage_checks.csv flip: 3.6e-06
+  stage       iii E 50000  insert  rep  0: viol 0 (replay 0) cap 0 | max rel diff vs stage_checks.csv insert: 1.8e-06
+  cost        iii E 1000   score   rep  1: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 1000   rb      rep  1: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 1000   flip    rep  1: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 1000   insert  rep  1: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 1000   fd_h05  rep  1: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 1000   score   rep  2: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 1000   rb      rep  2: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 1000   flip    rep  2: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 1000   insert  rep  2: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 1000   fd_h05  rep  2: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 1000   score   rep  3: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 1000   rb      rep  3: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 1000   flip    rep  3: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 1000   insert  rep  3: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 1000   fd_h05  rep  3: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 10000  score   rep  1: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 10000  rb      rep  1: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 10000  flip    rep  1: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 10000  insert  rep  1: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 10000  fd_h05  rep  1: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 10000  score   rep  2: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 10000  rb      rep  2: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 10000  flip    rep  2: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 10000  insert  rep  2: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 10000  fd_h05  rep  2: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 10000  score   rep  3: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 10000  rb      rep  3: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 10000  flip    rep  3: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 10000  insert  rep  3: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 10000  fd_h05  rep  3: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 50000  score   rep  1: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 50000  rb      rep  1: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 50000  flip    rep  1: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 50000  insert  rep  1: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 50000  fd_h05  rep  1: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 50000  score   rep  2: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 50000  rb      rep  2: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 50000  flip    rep  2: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 50000  insert  rep  2: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 50000  fd_h05  rep  2: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 50000  score   rep  3: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 50000  rb      rep  3: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 50000  flip    rep  3: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 50000  insert  rep  3: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  cost        iii E 50000  fd_h05  rep  3: viol 0 (replay 0) cap 0 | timing run (no stored estimate)
+  replicate   iii E 10000  rb      rep  1: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  flip    rep  1: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  insert  rep  1: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  fd_h05  rep  1: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  rb      rep  2: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  flip    rep  2: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  insert  rep  2: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  fd_h05  rep  2: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  rb      rep  3: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  flip    rep  3: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  insert  rep  3: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  fd_h05  rep  3: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  rb      rep  4: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  flip    rep  4: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  insert  rep  4: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  fd_h05  rep  4: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  rb      rep  5: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  flip    rep  5: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  insert  rep  5: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  fd_h05  rep  5: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  rb      rep  6: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  flip    rep  6: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  insert  rep  6: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  fd_h05  rep  6: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  rb      rep  7: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  flip    rep  7: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  insert  rep  7: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  fd_h05  rep  7: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  rb      rep  8: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  flip    rep  8: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  insert  rep  8: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  fd_h05  rep  8: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  rb      rep  9: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  flip    rep  9: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  insert  rep  9: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  fd_h05  rep  9: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  rb      rep 10: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  flip    rep 10: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  insert  rep 10: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  fd_h05  rep 10: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  rb      rep 11: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  flip    rep 11: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  insert  rep 11: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  fd_h05  rep 11: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  rb      rep 12: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  flip    rep 12: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  insert  rep 12: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  fd_h05  rep 12: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  rb      rep 13: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  flip    rep 13: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  insert  rep 13: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  fd_h05  rep 13: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  rb      rep 14: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  flip    rep 14: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  insert  rep 14: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  fd_h05  rep 14: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  rb      rep 15: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  flip    rep 15: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  insert  rep 15: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  fd_h05  rep 15: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  rb      rep 16: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  flip    rep 16: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  insert  rep 16: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  fd_h05  rep 16: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  rb      rep 17: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  flip    rep 17: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  insert  rep 17: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  fd_h05  rep 17: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  rb      rep 18: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  flip    rep 18: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  insert  rep 18: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  fd_h05  rep 18: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  rb      rep 19: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  flip    rep 19: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  insert  rep 19: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  fd_h05  rep 19: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  rb      rep 20: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  flip    rep 20: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  insert  rep 20: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  replicate   iii E 10000  fd_h05  rep 20: viol 0 (replay 0) cap 0 | replicate (aggregates only stored)
+  calibration cal E 1000   target  rep  0: viol 0 (replay 0) cap 0 | rel diff vs calibration_synthetic_target.csv v: 3.8e-07
+  calibration cal E 5000   target  rep  0: viol 0 (replay 0) cap 0 | rel diff vs calibration_synthetic_target.csv v: 4.8e-07
+  calibration cal E 10000  target  rep  0: viol 0 (replay 0) cap 0 | rel diff vs calibration_synthetic_target.csv v: 4.6e-07
+  calibration cal E 50000  target  rep  0: viol 0 (replay 0) cap 0 | rel diff vs calibration_synthetic_target.csv v: 2.9e-06
+  calibration cal E 1000   se_check rep  0: viol 0 (replay 0) cap 0 | θ from calibration_summary.csv (6 s.f.)
+  calibration cal E 5000   se_check rep  0: viol 0 (replay 0) cap 0 | θ from calibration_summary.csv (6 s.f.)
+  calibration cal E 10000  se_check rep  0: viol 0 (replay 0) cap 0 | θ from calibration_summary.csv (6 s.f.)
+  calibration cal E 50000  se_check rep  0: viol 0 (replay 0) cap 0 | θ from calibration_summary.csv (6 s.f.)
+  calibration cal E 348.4  final_theta_hat rep  0: viol 0 (replay 0) cap 0 | θ̂ from calibration_summary.csv (6 s.f.)
+  calibration cal E 348.4  final_theta0 rep  0: viol 0 (replay 0) cap 0 | rel diff vs calibration_canali_fit.csv sim_v_theta0: 4.6e-07
+  calibration cal E 614.8  final_theta_hat rep  0: viol 0 (replay 0) cap 0 | θ̂ from calibration_summary.csv (6 s.f.)
+  calibration cal E 614.8  final_theta0 rep  0: viol 0 (replay 0) cap 0 | rel diff vs calibration_canali_fit.csv sim_v_theta0: 1.1e-08
+  calibration cal E 942.1  final_theta_hat rep  0: viol 0 (replay 0) cap 0 | θ̂ from calibration_summary.csv (6 s.f.)
+  calibration cal E 942.1  final_theta0 rep  0: viol 0 (replay 0) cap 0 | rel diff vs calibration_canali_fit.csv sim_v_theta0: 1.9e-06
+  calibration cal E 1626   final_theta_hat rep  0: viol 0 (replay 0) cap 0 | θ̂ from calibration_summary.csv (6 s.f.)
+  calibration cal E 1626   final_theta0 rep  0: viol 0 (replay 0) cap 0 | rel diff vs calibration_canali_fit.csv sim_v_theta0: 6.7e-07
+  calibration cal E 3811   final_theta_hat rep  0: viol 0 (replay 0) cap 0 | θ̂ from calibration_summary.csv (6 s.f.)
+  calibration cal E 3811   final_theta0 rep  0: viol 0 (replay 0) cap 0 | rel diff vs calibration_canali_fit.csv sim_v_theta0: 2.0e-07
+  calibration cal E 7009   final_theta_hat rep  0: viol 0 (replay 0) cap 0 | θ̂ from calibration_summary.csv (6 s.f.)
+  calibration cal E 7009   final_theta0 rep  0: viol 0 (replay 0) cap 0 | rel diff vs calibration_canali_fit.csv sim_v_theta0: 3.2e-07
+  calibration cal E 16670  final_theta_hat rep  0: viol 0 (replay 0) cap 0 | θ̂ from calibration_summary.csv (6 s.f.)
+  calibration cal E 16670  final_theta0 rep  0: viol 0 (replay 0) cap 0 | rel diff vs calibration_canali_fit.csv sim_v_theta0: 4.2e-07
+  calibration cal E 39060  final_theta_hat rep  0: viol 0 (replay 0) cap 0 | θ̂ from calibration_summary.csv (6 s.f.)
+  calibration cal E 39060  final_theta0 rep  0: viol 0 (replay 0) cap 0 | rel diff vs calibration_canali_fit.csv sim_v_theta0: 2.4e-06
+Guard audit: 176 runs, total guard violations 0 (replay 0), total cap counts 0
+
+== step: finalize (Thu Oct  8 14:50:23 UTC 2026) ==
+saved figures/fig_window.pdf
+┌ Warning: Assignment to `ok` in soft scope is ambiguous because a global variable by the same name exists: `ok` will be treated as a new local. Disambiguate by using `local ok` to suppress this warning or `global ok` to assign to the existing global variable.
+└ @ /home/user/IRIS-CODE/Task 4 - Coding/code/finalize.jl:52
+┌ Warning: Assignment to `s` in soft scope is ambiguous because a global variable by the same name exists: `s` will be treated as a new local. Disambiguate by using `local s` to suppress this warning or `global s` to assign to the existing global variable.
+└ @ /home/user/IRIS-CODE/Task 4 - Coding/code/finalize.jl:136
+  UNIT_TESTS_T01_T40           PASS       TEST SUITE SUMMARY: 40/40 PASS (threads = 4)
+  T0_WINDOW_SELECTION          FAIL       T0 = 16 ps, T = 24 ps; per-run T0(E): 001/1000: 1 PASS; 001/5000: 2 PASS; 001/10000: 2 PASS; 001/50000: 1 PASS; 111/1000: 12 PASS; 111/5000: 16 FAIL; 111/10000: 1 PASS; 111/50000: 1 PASS
+  GRADCHECK_STAGE_i            PASS       3 resolved field×param rows; max |z| = 2.65; 1/12 with |z| ≥ 1.96 (binomial p = 0.460)
+  RESOLUTION_STAGE_i           PASS       all 3 rows resolved
+  GRADCHECK_STAGE_ii           PASS       6 resolved field×param rows; max |z| = 1.45; 0/24 with |z| ≥ 1.96 (binomial p = 0.631)
+  RESOLUTION_STAGE_ii          PASS       all 6 rows resolved
+  GRADCHECK_STAGE_iii          PASS       13 resolved field×param rows; max |z| = 2.28; 1/52 with |z| ≥ 1.96 (binomial p = 0.521)
+  RESOLUTION_STAGE_iii         UNRESOLVED UNRESOLVED rows: 1000 V/cm DtK_g1 (SNR 0.77); 1000 V/cm DtK_g2 (SNR 0.22); 1000 V/cm DtK_f1 (SNR 2.3); 1000 V/cm DtK_f3 (SNR 0.9); 10000 V/cm DtK_f1 (SNR 1.08); 10000 V/cm DtK_f2 (SNR 2.7); 10000 V/cm DtK_f3 (SNR 1.0); 50000 V/cm DtK_f1 (SNR 0.37)
+  FD_STEP_AGREEMENT            PASS       max |z| = 2.25; 1/22 with |z| ≥ 1.96 (binomial p = 1.000)
+  TRIPLE_EQUIVALENCE           PASS       max |z| = 1.53; 0/22 with |z| ≥ 1.96 (binomial p = 0.625)
+  GAMMA_STAR_GUARD             PASS       stage_checks 0; transient 0; canali_comparison.csv 0; stage1_ratio.csv 0; calibration_synthetic.csv 0; calibration_canali.csv 0; guard_audit.csv (176 re-executed runs incl. replays) 0
+  ENERGY_CAP                   PASS       stage_checks 0; transient 0; canali_comparison.csv 0; stage1_ratio.csv 0; calibration_synthetic.csv 0; calibration_canali.csv 0; guard_audit.csv (176 re-executed runs incl. replays) 0
+  STAGE1_RATIO_PRECISION       PASS       3·SE = 0.1201
+  STAGE1_RATIO_AGREEMENT       PASS       1.7602 ± 0.0400 vs 1.7778
+  HEAVY_TAIL_DIAGNOSTICS       PASS       max top-10 share 0.0035; max kurtosis 25.4 (insert 10000 V/cm i Xi_d)
+  SE_CALIBRATION               PASS       3/35 CIs exclude 1 (binomial p = 0.254); median C_R 0.997, bootstrap 95% CI [0.952, 1.095]: consistent with calibrated SEs
+  CANALI_DATA_VALID            PASS       VALID (38 rows, direction <111>)
+  CANALI_VD_COMPARISON         FAIL       400: -5.0 % PASS; 1000: -10.2 % FAIL; 2000: -7.5 % PASS; 5000: -2.4 % PASS; 10000: 1.3 % PASS; 20000: 6.2 % PASS; 50000: 5.8 % PASS
+  CANALI_MU0                   PASS       sim 1357 ± 39 vs target 1491 ± 18 (-8.9 %); Table I stated 1450 (-6.4 %)
+  CANALI_VSAT                  PASS       sim 1.137e+07 ± 9.9e+04 vs target 1.047e+07 ± 2.3e+05 (+8.6 %); Table I stated 1.05e+07 (+8.3 %)
+  COST_7PARAM_E1000            INFO       score 6.9s, median WNV/score 1.00; rb 13.1s, median WNV/score 1.90; flip 29.0s, median WNV/score 11.48; insert 31.9s, median WNV/score 12.62; fd_h05 99.4s, median WNV/score 36.94
+  COST_7PARAM_E10000           INFO       score 7.3s, median WNV/score 1.00; rb 13.9s, median WNV/score 1.90; flip 30.4s, median WNV/score 19.85; insert 32.9s, median WNV/score 21.56; fd_h05 100.6s, median WNV/score 31.25
+  COST_7PARAM_E50000           INFO       score 7.2s, median WNV/score 1.00; rb 14.8s, median WNV/score 2.04; flip 31.6s, median WNV/score 39.56; insert 34.9s, median WNV/score 43.72; fd_h05 104.6s, median WNV/score 9.18
+  CALIBRATION_SYNTHETIC_XI     PASS       Ξ̂_d = 9.0831 ± 0.0510
+  CALIBRATION_CANALI           INFO       Xi_d 9.611; DtK_g1 0.5028; DtK_g2 0.803; DtK_g3 9.585; DtK_f1 0.3007; DtK_f2 1.987; DtK_f3 1.963; L(θ0) → L(θ̂): 1.226e+12 → 4.678e+11
+  INTEGRITY_HASHES             PASS       all 21 files MATCH
+OVERALL STATUS: NOT ALL PASS: T0_WINDOW_SELECTION=FAIL, RESOLUTION_STAGE_iii=UNRESOLVED, CANALI_VD_COMPARISON=FAIL
+
+== step: audit (Thu Oct  8 14:50:34 UTC 2026) ==
+--- 1. integrity (run-start manifest) ---
+  code/Manifest.toml                   MATCH    expected 96c95607724c… actual 96c95607724c…
+  code/Project.toml                    MATCH    expected 90f9141dbce5… actual 90f9141dbce5…
+  code/audit_claims.jl                 MATCH    expected 2007116874ec… actual 2007116874ec…
+  code/calibrate.jl                    MATCH    expected 646fc07d0b7c… actual 646fc07d0b7c…
+  code/calibrate_run.jl                MATCH    expected fb322ef8d4cf… actual fb322ef8d4cf…
+  code/diag_triple_variance.jl         MATCH    expected f8e24fa13635… actual f8e24fa13635…
+  code/digitise_canali.py              MATCH    expected 74807fc665cf… actual 74807fc665cf…
+  code/finalize.jl                     MATCH    expected 1d179bcfccbb… actual 1d179bcfccbb…
+  code/guard_audit.jl                  MATCH    expected f6442f664549… actual f6442f664549…
+  code/infra.jl                        MATCH    expected c138a6264619… actual c138a6264619…
+  code/make_figures.py                 MATCH    expected 9fcdce945ca5… actual 9fcdce945ca5…
+  code/run_stages.jl                   MATCH    expected 9a7ecf502b9b… actual 9a7ecf502b9b…
+  code/section4.jl                     MATCH    expected 4d8ad539022e… actual 4d8ad539022e…
+  code/targets.jl                      MATCH    expected 2de2d903fbbc… actual 2de2d903fbbc…
+  code/test/runtests.jl                MATCH    expected 4c3bbc44fbf9… actual 4c3bbc44fbf9…
+  code/toys.jl                         MATCH    expected fc16477858fe… actual fc16477858fe…
+  code/transient_vt.jl                 MATCH    expected 8608dc5b6cf2… actual 8608dc5b6cf2…
+  data/canali_300K.csv                 MATCH    expected a9c45ab20a92… actual a9c45ab20a92…
+  data/canali_digitisation_log.csv     MATCH    expected c888898227f2… actual c888898227f2…
+  data/canali_source/Canali_1975.pdf   MATCH    expected 304d3a8d45f6… actual 304d3a8d45f6…
+  outputs/PREREGISTERED_RULES.md       MATCH    expected d39e5b923430… actual d39e5b923430…
+--- 2. status agreement ---
+  26 rules compared; SUMMARY line: OVERALL STATUS: NOT ALL PASS: T0_WINDOW_SELECTION=FAIL, RESOLUTION_STAGE_iii=UNRESOLVED, CANALI_VD_COMPARISON=FAIL
+--- 3. recomputation from raw columns ---
+Audit: 268 checks, 0 mismatches → AUDIT PASS
+
+== end Thu Oct  8 14:50:36 UTC 2026 ==

@@ -1,0 +1,37 @@
+ERROR: LoadError: ArgumentError: Package ForwardDiff [f6369f11-7733-5829-9624-2563aa707210] is required but does not seem to be installed:
+ - Run `Pkg.instantiate()` to install all recorded dependencies.
+
+Stacktrace:
+  [1] __require_prelocked(pkg::Base.PkgId, env::String)
+    @ Base ./loading.jl:2717
+  [2] _require_prelocked(uuidkey::Base.PkgId, env::String)
+    @ Base ./loading.jl:2597
+  [3] macro expansion
+    @ ./loading.jl:2525 [inlined]
+  [4] macro expansion
+    @ ./lock.jl:376 [inlined]
+  [5] __require(into::Module, mod::Symbol)
+    @ Base ./loading.jl:2489
+  [6] require
+    @ ./loading.jl:2465 [inlined]
+  [7] eval_import_path
+    @ ./module.jl:36 [inlined]
+  [8] eval_import_path_all(at::Module, path::Expr, keyword::String)
+    @ Base ./module.jl:60
+  [9] _eval_using(to::Module, path::Expr)
+    @ Base ./module.jl:137
+ [10] top-level scope
+    @ /home/user/IRIS-CODE/Task 4 - Coding/code/targets.jl:6
+ [11] include(mapexpr::Function, mod::Module, _path::String)
+    @ Base ./Base.jl:310
+ [12] top-level scope
+    @ /home/user/IRIS-CODE/Task 4 - Coding/code/test/runtests.jl:9
+ [13] include(mod::Module, _path::String)
+    @ Base ./Base.jl:309
+ [14] exec_options(opts::Base.JLOptions)
+    @ Base ./client.jl:344
+ [15] _start()
+    @ Base ./client.jl:577
+in expression starting at /home/user/IRIS-CODE/Task 4 - Coding/code/targets.jl:4
+in expression starting at /home/user/IRIS-CODE/Task 4 - Coding/code/test/runtests.jl:9
+EXIT 1

@@ -1,0 +1,21 @@
+┌ Warning: Assignment to `rs` in soft scope is ambiguous because a global variable by the same name exists: `rs` will be treated as a new local. Disambiguate by using `local rs` to suppress this warning or `global rs` to assign to the existing global variable.
+└ @ /home/user/IRIS-CODE/Section4/code/diag_triple_variance.jl:50
+== 1. decomposition at T0 = 16 ps, T = 24 ps (stage iii, 1e4 V/cm), N = 20000, Ξ_d and D_tK_g3 ==
+  Xi_d    insert Var(g) 6.235e+10 | score+b Var 1.853e+09 | ratio 33.6 | E[W] 14.53 | alt before T0: 66% of alts, 76% of E[g²], mean g 3.154e+03±1.5e+03 | after T0: mean g -3.301e+03±8.7e+02 | corr(Y,V) 0.745 | Var(Y−V)/(VarY+VarV) 0.255 | replay identity 20000/20000
+  Xi_d    flip   Var(g) 5.901e+10 | score+b Var 1.853e+09 | ratio 31.8 | E[W] 14.52 | alt before T0: 66% of alts, 74% of E[g²], mean g -8.780e+02±1.5e+03 | after T0: mean g -4.668e+03±8.7e+02 | corr(Y,V) 0.755 | Var(Y−V)/(VarY+VarV) 0.245 | replay identity 20000/20000
+  DtK_g3  insert Var(g) 2.858e+10 | score+b Var 9.899e+08 | ratio 28.9 | E[W] 9.52 | alt before T0: 67% of alts, 73% of E[g²], mean g 1.671e+03±1.0e+03 | after T0: mean g -6.616e+02±6.2e+02 | corr(Y,V) 0.732 | Var(Y−V)/(VarY+VarV) 0.268 | replay identity 20000/20000
+  DtK_g3  flip   Var(g) 2.891e+10 | score+b Var 9.899e+08 | ratio 29.2 | E[W] 9.50 | alt before T0: 66% of alts, 72% of E[g²], mean g -2.000e+02±1.0e+03 | after T0: mean g -1.078e+03±6.3e+02 | corr(Y,V) 0.726 | Var(Y−V)/(VarY+VarV) 0.274 | replay identity 20000/20000
+
+== 2. window scaling (Ξ_d and D_tK_g3): per-electron variances and candidates per electron ==
+  T0  0.0 T  1.0 ps | Xi_d   Var(score+b) 5.176e+08  Var(insert) 5.473e+08  var ratio 1.06  | approx 7-param cost ratio 4.3 → WNV ratio 4.5
+  T0  0.0 T  1.0 ps | DtK_g3 Var(score+b) 3.393e+08  Var(insert) 3.976e+08  var ratio 1.17  | approx 7-param cost ratio 4.3 → WNV ratio 5.0
+  T0  0.5 T  2.0 ps | Xi_d   Var(score+b) 7.670e+08  Var(insert) 1.824e+09  var ratio 2.38  | approx 7-param cost ratio 4.4 → WNV ratio 10.4
+  T0  0.5 T  2.0 ps | DtK_g3 Var(score+b) 4.222e+08  Var(insert) 1.204e+09  var ratio 2.85  | approx 7-param cost ratio 4.4 → WNV ratio 12.4
+  T0  1.0 T  4.0 ps | Xi_d   Var(score+b) 7.874e+08  Var(insert) 3.907e+09  var ratio 4.96  | approx 7-param cost ratio 4.4 → WNV ratio 21.9
+  T0  1.0 T  4.0 ps | DtK_g3 Var(score+b) 4.196e+08  Var(insert) 2.242e+09  var ratio 5.34  | approx 7-param cost ratio 4.4 → WNV ratio 23.6
+  T0  2.0 T 10.0 ps | Xi_d   Var(score+b) 7.353e+08  Var(insert) 9.322e+09  var ratio 12.68  | approx 7-param cost ratio 4.5 → WNV ratio 57.0
+  T0  2.0 T 10.0 ps | DtK_g3 Var(score+b) 3.961e+08  Var(insert) 4.923e+09  var ratio 12.43  | approx 7-param cost ratio 4.5 → WNV ratio 55.9
+  T0  8.0 T 16.0 ps | Xi_d   Var(score+b) 1.233e+09  Var(insert) 2.785e+10  var ratio 22.59  | approx 7-param cost ratio 4.5 → WNV ratio 101.5
+  T0  8.0 T 16.0 ps | DtK_g3 Var(score+b) 6.462e+08  Var(insert) 1.402e+10  var ratio 21.69  | approx 7-param cost ratio 4.5 → WNV ratio 97.4
+  T0 16.0 T 24.0 ps | Xi_d   Var(score+b) 1.824e+09  Var(insert) 6.052e+10  var ratio 33.17  | approx 7-param cost ratio 4.5 → WNV ratio 149.1
+  T0 16.0 T 24.0 ps | DtK_g3 Var(score+b) 9.761e+08  Var(insert) 2.906e+10  var ratio 29.77  | approx 7-param cost ratio 4.5 → WNV ratio 133.8

@@ -1,0 +1,24 @@
+ERROR: LoadError: MethodError: no method matching println(::String, ::String, ::String, ::String, ::String; Dates_now::String)
+The definition in Core may have intended to extend (Base).println
+This method does not support all of the given keyword arguments (and may not support any).
+
+Closest candidates are:
+  println(::Any...) got unsupported keyword argument "Dates_now"
+   @ Base coreio.jl:9
+  println(!Matched::IO, ::Any...) got unsupported keyword argument "Dates_now"
+   @ Base strings/io.jl:77
+  println(::Any, ::Any) got unsupported keyword argument "Dates_now"
+   @ Base coreio.jl:6
+  ...
+
+Stacktrace:
+ [1] top-level scope
+   @ /home/user/IRIS-CODE/Task 4 - Coding/outputs/logs/dev/check_2A_literal.jl:10
+ [2] include(mod::Module, _path::String)
+   @ Base ./Base.jl:309
+ [3] exec_options(opts::Base.JLOptions)
+   @ Base ./client.jl:344
+ [4] _start()
+   @ Base ./client.jl:577
+in expression starting at /home/user/IRIS-CODE/Task 4 - Coding/outputs/logs/dev/check_2A_literal.jl:10
+EXIT 1

@@ -1,0 +1,33 @@
+deskew 0.5883 deg; frame 383,1082,177,1085
+calib E: x = -106.617 + 212.415 log10E ; calib v: y = 1680.578 + -207.011 log10v
+  tick_labelled      E=1e3 V/cm               recovered 1000.2  rel_err +0.0002
+  tick_labelled      E=1e4 V/cm               recovered 9995.3  rel_err -0.0005
+  tick_labelled      E=1e5 V/cm               recovered 1.0002e+05  rel_err +0.0002
+  tick_corner_check  E=1e2 V/cm at left frame recovered 201.84  rel_err +1.0184
+  tick_labelled      v=1e7 cm/s               recovered 1e+07  rel_err -0.0000
+  tick_labelled      v=1e6 cm/s               recovered 1e+06  rel_err -0.0000
+  tick_minor_check   E=2e3 V/cm               recovered 2009.3  rel_err +0.0047
+  tick_minor_check   E=2e4 V/cm               recovered 20174  rel_err +0.0087
+  tick_minor_check   E=4e2 V/cm               recovered 401.74  rel_err +0.0043
+  tick_minor_check   E=4e3 V/cm               recovered 4042.9  rel_err +0.0107
+  tick_minor_check   E=6e2 V/cm               recovered 596.73  rel_err -0.0055
+  tick_minor_check   E=6e3 V/cm               recovered 6037.9  rel_err +0.0063
+  tick_minor_check   E=6e4 V/cm               recovered 60108  rel_err +0.0018
+  tick_minor_check   E=8e2 V/cm               recovered 799.63  rel_err -0.0005
+  tick_minor_check   E=8e3 V/cm               recovered 8047.1  rel_err +0.0059
+  tick_minor_check   E=8e4 V/cm               recovered 79706  rel_err -0.0037
+  tick_minor_check   v=2e6 cm/s               recovered 2.0155e+06  rel_err +0.0078
+  tick_minor_check   v=3e6 cm/s               recovered 2.9914e+06  rel_err -0.0029
+  tick_minor_check   v=4e6 cm/s               recovered 4.0169e+06  rel_err +0.0042
+  tick_minor_check   v=5e5 cm/s               recovered 4.9079e+05  rel_err -0.0184
+  tick_minor_check   v=5e6 cm/s               recovered 5.0163e+06  rel_err +0.0033
+  tick_minor_check   v=6e5 cm/s               recovered 5.9957e+05  rel_err -0.0007
+  tick_minor_check   v=6e6 cm/s               recovered 6.0284e+06  rel_err +0.0047
+  tick_minor_check   v=7e5 cm/s               recovered 7.003e+05  rel_err +0.0004
+  tick_minor_check   v=7e6 cm/s               recovered 7.0442e+06  rel_err +0.0063
+  tick_minor_check   v=8e5 cm/s               recovered 8.0511e+05  rel_err +0.0064
+  tick_minor_check   v=8e6 cm/s               recovered 8.0025e+06  rel_err +0.0003
+  tick_minor_check   v=9e5 cm/s               recovered 8.9484e+05  rel_err -0.0057
+  tick_minor_check   v=9e6 cm/s               recovered 8.9972e+06  rel_err -0.0003
+blobs 52, kept 13, rejected 39
+labelled-tick 2% rule: PASS; minor ticks: PASS

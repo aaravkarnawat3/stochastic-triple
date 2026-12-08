@@ -1,0 +1,33 @@
+% auto-generated from the rule table; status words identical to outputs/rule_status.csv
+\begin{tabular}{p{4.2cm}p{7.0cm}l}
+\toprule
+Check & Rule & Result\\
+\midrule
+UNIT\_TESTS\_T01\_T40 & 40/40 PASS & PASS\\
+T0\_WINDOW\_SELECTION & every 1-ps window from T0 to 20 ps: $|$diff$|$ $<$ max(0.5\% m, 2 SE) & FAIL\\
+GRADCHECK\_STAGE\_i & 5.1: no $|$z$|$ $>$ 3 and misses consistent with 5 \% & PASS\\
+RESOLUTION\_STAGE\_i & SNR\_FD = $|$g\_FD$|$/SE ≥ 3 & PASS\\
+GRADCHECK\_STAGE\_ii & 5.1: no $|$z$|$ $>$ 3 and misses consistent with 5 \% & PASS\\
+RESOLUTION\_STAGE\_ii & SNR\_FD = $|$g\_FD$|$/SE ≥ 3 & PASS\\
+GRADCHECK\_STAGE\_iii & 5.1: no $|$z$|$ $>$ 3 and misses consistent with 5 \% & PASS\\
+RESOLUTION\_STAGE\_iii & SNR\_FD = $|$g\_FD$|$/SE ≥ 3 & UNRESOLVED\\
+FD\_STEP\_AGREEMENT & 5.1 rule on z\_steps & PASS\\
+TRIPLE\_EQUIVALENCE & 5.1 rule & PASS\\
+GAMMA\_STAR\_GUARD & 0 in every run & PASS\\
+ENERGY\_CAP & 0 (Amendment 1) & PASS\\
+STAGE1\_RATIO\_PRECISION & ≤ 0.1778 & PASS\\
+STAGE1\_RATIO\_AGREEMENT & $|$ratio − target$|$ ≤ 3 SE & PASS\\
+HEAVY\_TAIL\_DIAGNOSTICS & top-10 share ≤ 0.05 and kurtosis ≤ 50 (Amendment 1) & PASS\\
+SE\_CALIBRATION & misses consistent with 5 \% (binomial p ≥ 0.05; Amendment 2B) & PASS\\
+CANALI\_DATA\_VALID & VALID & PASS\\
+CANALI\_VD\_COMPARISON & $|$sim − exp$|$ $<$ max(10 \% exp, 2 SE\_sim) at every field & FAIL\\
+CANALI\_MU0 & $|$sim − target$|$ $<$ max(10 \%, 2 SE) & PASS\\
+CANALI\_VSAT & $|$sim − target$|$ $<$ max(10 \%, 2 SE) & PASS\\
+COST\_7PARAM\_E1000 & recorded (no pass rule) & INFO\\
+COST\_7PARAM\_E10000 & recorded (no pass rule) & INFO\\
+COST\_7PARAM\_E50000 & recorded (no pass rule) & INFO\\
+CALIBRATION\_SYNTHETIC\_XI & $|$Ξ̂ − 9$|$ ≤ 3 SE (Amendment 2B) & PASS\\
+CALIBRATION\_CANALI & report whatever it converges to & INFO\\
+INTEGRITY\_HASHES & all MATCH & PASS\\
+\bottomrule
+\end{tabular}

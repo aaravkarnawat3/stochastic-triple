@@ -1,0 +1,236 @@
+== Section 4 run 20261008_075700 | steps: transient stages calibration finalize audit ==
+Julia 1.13.0 | threads 4 | Linux x86_64-conda-linux-gnu | 2026-10-08T07:57:00.831
+  S4_N = (default)
+  S4_N_TRANSIENT = (default)
+  S4_N_CANALI = (default)
+  S4_N_BENCH = (default)
+  S4_N_REP = (default)
+  S4_R_REP = (default)
+  S4_N_RATIO = (default)
+  S4_CAL_ITERS = (default)
+  S4_CAL_LR = (default)
+  S4_CAL_N = (default)
+  S4_CAL_NTARGET = (default)
+  S4_CAL_NFINAL = (default)
+Run-start SHA-256 manifest (/home/user/IRIS-CODE/Section4/outputs/logs/manifest_20261008_075700.txt):
+  outputs/PREREGISTERED_RULES.md          a1355f2bc1652ff4b2282bed87348b2e81667c3332926a66b2556676635ff176
+  code/Project.toml                       90f9141dbce5ffd1f55eed6a21bac60d7af250519734ac0b0f00c2d7916cbc1e
+  code/Manifest.toml                      96c95607724cfe9543a988aa6e5ce01a0b776b7e71dbe50f954ea19e95f74a6f
+  data/canali_300K.csv                    a9c45ab20a92a477a1a6e213f9df89a2384ad8abbbdbc1d00313790603edeb56
+  data/canali_digitisation_log.csv        c888898227f27f121ad581d736a8ed2d7fb25056ad2caf8e068c0e4fc39ded17
+  data/canali_source/Canali_1975.pdf      304d3a8d45f62404663059762313e79a1a8957fad15d215e6343f68e0105728f
+  code/audit_claims.jl                    2007116874ec9ea0523b7f3b8d6b3dfbf6dbb13695499f9a87f7688487f28582
+  code/calibrate.jl                       646fc07d0b7cd3c20649875c12d3727756dbeb7c08acacddf3b951d88e701e38
+  code/calibrate_run.jl                   fb322ef8d4cf4a4748eaaf9c73c2d3d1799480af5ed0eeec969b50b85ed488f0
+  code/digitise_canali.py                 74807fc665cfa23f4ed0993b6e6c3d5322cab1a67271b32f0026a896f19438bc
+  code/finalize.jl                        53c59d105f3ce5a34bc7b24254d3c45b02a82c76500c625a85125d1678944093
+  code/infra.jl                           c138a6264619fe5766da7d62566004e677f1ee50bcdbe185f7847f628d6d4f51
+  code/make_figures.py                    9fcdce945ca5dcdc7f94daae35b7c8c239a1c688f756157e4e60fb1f89969d10
+  code/run_stages.jl                      9a7ecf502b9b9215a9efd760a13d1ed1eb64c1a0716b5610fd473326d91290a5
+  code/section4.jl                        57979b8a9ec72b6395442579d3eaea56c9cd7248f3749461183e6eeba7f8174a
+  code/targets.jl                         2de2d903fbbc0c34380405a1399a5268dd780fb7430350bf8bdccc9cac4b5c28
+  code/toys.jl                            fc16477858fe587cc6e1d1f072aaaff64db10ccb6f0f01b96a0deb576ff4c5e1
+  code/transient_vt.jl                    8608dc5b6cf29441665eaaefad02525706f5bcef2c2639bcce90daf162618254
+  code/test/runtests.jl                   4c3bbc44fbf980e23ee715cefc4db8df085d0fadbf1d9cf19b3b14f94f3a69db
+
+== step: transient (Thu Oct  8 07:57:01 UTC 2026) ==
+Transient study: T_MAX = 40 ps, 0.1-ps bins, N = 100000 per run, threads = 4
+  [001] E = 1000   V/cm: T0(E) = 1 ps PASS | worst window 11-12 ps z = 1.68 | late mean 1.2985e+06 cm/s | viol 0 cap 0 | 54 s
+  [001] E = 5000   V/cm: T0(E) = 2 ps PASS | worst window 8-9 ps z = 1.85 | late mean 4.4668e+06 cm/s | viol 0 cap 0 | 53 s
+  [001] E = 10000  V/cm: T0(E) = 2 ps PASS | worst window 7-8 ps z = 1.85 | late mean 6.3215e+06 cm/s | viol 0 cap 0 | 55 s
+  [001] E = 50000  V/cm: T0(E) = 1 ps PASS | worst window 15-16 ps z = 1.97 | late mean 9.5647e+06 cm/s | viol 0 cap 0 | 56 s
+  [111] E = 1000   V/cm: T0(E) = 12 ps PASS | worst window 17-18 ps z = 1.76 | late mean 1.3243e+06 cm/s | viol 0 cap 0 | 50 s
+  [111] E = 5000   V/cm: T0(E) = 16 ps FAIL | worst window 18-19 ps z = 2.50 | late mean 4.8181e+06 cm/s | viol 0 cap 0 | 53 s
+  [111] E = 10000  V/cm: T0(E) = 1 ps PASS | worst window 7-8 ps z = 1.70 | late mean 7.0213e+06 cm/s | viol 0 cap 0 | 53 s
+  [111] E = 50000  V/cm: T0(E) = 1 ps PASS | worst window 7-8 ps z = 1.94 | late mean 1.0450e+07 cm/s | viol 0 cap 0 | 53 s
+T0 rule: FAIL at 111/5000; fallback T0 = 16 ps, T = 24 ps
+Saved transient_vt.csv, t0_window.csv, t0_selection.csv, t0_choice.csv
+
+== step: stages (Thu Oct  8 08:04:12 UTC 2026) ==
+Stage run: T0 = 16.0 ps, T = 24.0 ps (from t0_choice.csv, rule FAIL) | N = 100000 | threads 4
+  stage i   E   1000 Xi_d    FD -3.068e+03±1.0e+02 SNR  29.6 | z flip +0.71 ins -0.17 score +0.07 rb +0.05 steps -0.39 | PASS
+  stage i   E   1000: v = 1.9061e+04 ± 1.6e+02 m/s | times (s): score/RB 42 flip 35 insert 44 fd05 41 fd02 42 | viol 0 cap 0
+  stage i   E   3000 Xi_d    FD -2.462e+03±1.0e+02 SNR  23.5 | z flip +1.03 ins +2.65 score +1.51 rb +1.62 steps -0.27 | PASS
+  stage i   E   3000: v = 2.1940e+04 ± 1.7e+02 m/s | times (s): score/RB 43 flip 35 insert 45 fd05 45 fd02 42 | viol 0 cap 0
+  stage i   E  10000 Xi_d    FD -1.179e+03±8.8e+01 SNR  13.4 | z flip -0.14 ins -1.56 score +0.77 rb +1.18 steps +0.17 | PASS
+  stage i   E  10000: v = 1.6720e+04 ± 1.4e+02 m/s | times (s): score/RB 39 flip 34 insert 46 fd05 44 fd02 43 | viol 0 cap 0
+  stage ii  E   1000 Xi_d    FD -2.293e+03±8.0e+01 SNR  28.7 | z flip +0.21 ins -0.33 score -0.20 rb -0.20 steps -1.65 | PASS
+  stage ii  E   1000 DtK_g3  FD -7.919e+02±6.7e+01 SNR  11.8 | z flip -0.78 ins +0.30 score -0.79 rb -0.77 steps +0.63 | PASS
+  stage ii  E   1000: v = 1.5883e+04 ± 1.0e+02 m/s | times (s): score/RB 36 flip 42 insert 50 fd05 73 fd02 73 | viol 0 cap 0
+  stage ii  E  10000 Xi_d    FD -5.335e+03±5.2e+01 SNR 103.3 | z flip +0.49 ins -1.32 score -0.65 rb -0.69 steps +1.11 | PASS
+  stage ii  E  10000 DtK_g3  FD -7.253e+02±4.7e+01 SNR  15.5 | z flip -1.45 ins -0.34 score -0.38 rb -0.43 steps -0.93 | PASS
+  stage ii  E  10000: v = 7.4302e+04 ± 1.2e+02 m/s | times (s): score/RB 38 flip 43 insert 51 fd05 80 fd02 79 | viol 0 cap 0
+  stage ii  E  50000 Xi_d    FD -4.006e+03±2.7e+01 SNR 146.0 | z flip -0.68 ins +1.10 score +1.34 rb +1.34 steps -1.48 | PASS
+  stage ii  E  50000 DtK_g3  FD +3.363e+03±2.6e+01 SNR 129.5 | z flip -0.49 ins -0.55 score -0.63 rb -0.66 steps -1.35 | PASS
+  stage ii  E  50000: v = 9.9070e+04 ± 1.2e+02 m/s | times (s): score/RB 37 flip 45 insert 53 fd05 81 fd02 79 | viol 0 cap 0
+  stage iii E   1000 Xi_d    FD -1.472e+03±8.7e+01 SNR  17.0 | z flip +0.28 ins -0.15 score +0.85 rb +0.90 steps -0.52 | PASS
+  stage iii E   1000 DtK_g1  FD +1.188e+03±1.6e+03 SNR   0.8 | z flip -0.64 ins -1.64 score -2.71 rb -2.70 steps -0.54 | UNRESOLVED (SNR_FD = 0.77 < 3)
+  stage iii E   1000 DtK_g2  FD -2.127e+02±9.5e+02 SNR   0.2 | z flip -0.07 ins -1.17 score -0.58 rb -0.57 steps -0.95 | UNRESOLVED (SNR_FD = 0.22 < 3)
+  stage iii E   1000 DtK_g3  FD -4.820e+02±7.5e+01 SNR   6.4 | z flip +0.52 ins +0.99 score +0.88 rb +0.97 steps +0.05 | PASS
+  stage iii E   1000 DtK_f1  FD -5.065e+03±2.2e+03 SNR   2.3 | z flip +1.61 ins +1.92 score +1.16 rb +1.16 steps -1.09 | UNRESOLVED (SNR_FD = 2.30 < 3)
+  stage iii E   1000 DtK_f2  FD -1.479e+03±3.8e+02 SNR   3.9 | z flip +0.64 ins -0.17 score +1.06 rb +1.09 steps -1.32 | PASS
+  stage iii E   1000 DtK_f3  FD -2.919e+02±3.2e+02 SNR   0.9 | z flip -1.23 ins -0.68 score -0.58 rb -0.55 steps +1.18 | UNRESOLVED (SNR_FD = 0.90 < 3)
+  stage iii E   1000: v = 1.2958e+04 ± 9.1e+01 m/s | times (s): score/RB 73 flip 159 insert 167 fd05 522 fd02 520 | viol 0 cap 0
+  stage iii E  10000 Xi_d    FD -3.958e+03±8.3e+01 SNR  48.0 | z flip +0.23 ins +0.52 score -0.61 rb -0.81 steps +0.92 | PASS
+  stage iii E  10000 DtK_g1  FD -5.890e+03±1.5e+03 SNR   4.0 | z flip +0.19 ins +0.59 score +1.08 rb +1.05 steps -0.50 | PASS
+  stage iii E  10000 DtK_g2  FD -4.198e+03±9.0e+02 SNR   4.7 | z flip +0.91 ins +1.36 score +1.08 rb +1.05 steps -0.93 | PASS
+  stage iii E  10000 DtK_g3  FD -8.283e+02±7.3e+01 SNR  11.4 | z flip +0.27 ins +0.46 score +1.85 rb +1.61 steps -0.45 | PASS
+  stage iii E  10000 DtK_f1  FD -2.254e+03±2.1e+03 SNR   1.1 | z flip +0.34 ins -0.27 score +0.49 rb +0.47 steps +1.28 | UNRESOLVED (SNR_FD = 1.08 < 3)
+  stage iii E  10000 DtK_f2  FD -9.763e+02±3.6e+02 SNR   2.7 | z flip +0.03 ins +1.09 score -0.68 rb -0.76 steps +0.49 | UNRESOLVED (SNR_FD = 2.70 < 3)
+  stage iii E  10000 DtK_f3  FD -3.205e+02±3.2e+02 SNR   1.0 | z flip -1.76 ins -0.38 score -1.51 rb -1.57 steps +2.07 | UNRESOLVED (SNR_FD = 1.00 < 3)
+  stage iii E  10000: v = 6.3301e+04 ± 7.6e+01 m/s | times (s): score/RB 77 flip 168 insert 173 fd05 525 fd02 509 | viol 0 cap 0
+  stage iii E  50000 Xi_d    FD -3.370e+03±5.5e+01 SNR  61.7 | z flip -0.20 ins +0.95 score +0.93 rb +0.89 steps -2.25 | PASS
+  stage iii E  50000 DtK_g1  FD -3.429e+03±9.6e+02 SNR   3.6 | z flip -1.59 ins +0.06 score -0.92 rb -0.93 steps +1.27 | PASS
+  stage iii E  50000 DtK_g2  FD -2.352e+03±6.0e+02 SNR   3.9 | z flip -1.45 ins -1.08 score +0.47 rb +0.46 steps +0.59 | PASS
+  stage iii E  50000 DtK_g3  FD +1.002e+03±4.9e+01 SNR  20.5 | z flip +0.39 ins +0.92 score -0.44 rb -0.50 steps -0.34 | PASS
+  stage iii E  50000 DtK_f1  FD +5.181e+02±1.4e+03 SNR   0.4 | z flip -1.61 ins +0.28 score -0.67 rb -0.68 steps +1.40 | UNRESOLVED (SNR_FD = 0.37 < 3)
+  stage iii E  50000 DtK_f2  FD +1.777e+03±2.5e+02 SNR   7.2 | z flip -2.28 ins -0.63 score -0.86 rb -0.88 steps -0.97 | PASS
+  stage iii E  50000 DtK_f3  FD +1.896e+03±2.3e+02 SNR   8.4 | z flip -0.03 ins +0.20 score +0.23 rb +0.22 steps +0.25 | PASS
+  stage iii E  50000: v = 9.5626e+04 ± 5.3e+01 m/s | times (s): score/RB 73 flip 166 insert 175 fd05 527 fd02 527 | viol 0 cap 0
+Stage (i) ratio v(9)/v(12) = 1.7602 ± 0.0400 (target 1.7778)
+Canali data: VALID (38 rows, direction <111>)
+Saved canali_comparison.csv / canali_check.csv
+  cost E 1000: median 7-param seconds (N=20000): score 6.9 rb 13.1 flip 29.0 insert 31.9 fd05 99.4
+  cost E 10000: median 7-param seconds (N=20000): score 7.3 rb 13.9 flip 30.4 insert 32.9 fd05 100.6
+  cost E 50000: median 7-param seconds (N=20000): score 7.2 rb 14.8 flip 31.6 insert 34.9 fd05 104.6
+  replicate  1 / 20 done
+  replicate  2 / 20 done
+  replicate  3 / 20 done
+  replicate  4 / 20 done
+  replicate  5 / 20 done
+  replicate  6 / 20 done
+  replicate  7 / 20 done
+  replicate  8 / 20 done
+  replicate  9 / 20 done
+  replicate 10 / 20 done
+  replicate 11 / 20 done
+  replicate 12 / 20 done
+  replicate 13 / 20 done
+  replicate 14 / 20 done
+  replicate 15 / 20 done
+  replicate 16 / 20 done
+  replicate 17 / 20 done
+  replicate 18 / 20 done
+  replicate 19 / 20 done
+  replicate 20 / 20 done
+Saved stage_checks.csv, diagnostics.csv, stage1_ratio.csv, canali_*.csv, cost.csv, replicate_calibration.csv
+
+== step: calibration (Thu Oct  8 10:50:33 UTC 2026) ==
+Calibration: T0 = 16.0 ps, T = 24.0 ps, Γ*_cal = 8.512956242178211e14 s^-1, iters 25, lr 0.4, Nv = Ng = 10000
+(A) synthetic: start Ξ_d = 12.0, true 9.0, all 7 parameters free
+  iter   1  Xi_d 12.0000  L/Lref 2.2891e-02  viol 0 cap 0  (57 s)
+  iter   2  Xi_d 11.1498  L/Lref 1.1682e-02  viol 0 cap 0  (60 s)
+  iter   3  Xi_d 10.6471  L/Lref 7.2917e-03  viol 0 cap 0  (60 s)
+  iter   4  Xi_d 10.2389  L/Lref 4.1586e-03  viol 0 cap 0  (61 s)
+  iter   5  Xi_d 9.9638  L/Lref 2.3361e-03  viol 0 cap 0  (60 s)
+  iter   6  Xi_d 9.7737  L/Lref 1.8306e-03  viol 0 cap 0  (59 s)
+  iter   7  Xi_d 9.6034  L/Lref 9.1384e-04  viol 0 cap 0  (58 s)
+  iter   8  Xi_d 9.4851  L/Lref 6.6533e-04  viol 0 cap 0  (57 s)
+  iter   9  Xi_d 9.3946  L/Lref 3.2604e-04  viol 0 cap 0  (59 s)
+  iter  10  Xi_d 9.3294  L/Lref 2.9263e-04  viol 0 cap 0  (62 s)
+  iter  11  Xi_d 9.2685  L/Lref 1.6399e-04  viol 0 cap 0  (61 s)
+  iter  12  Xi_d 9.2286  L/Lref 1.0638e-04  viol 0 cap 0  (58 s)
+  iter  13  Xi_d 9.1919  L/Lref 6.9382e-05  viol 0 cap 0  (59 s)
+  iter  14  Xi_d 9.1653  L/Lref 2.4430e-05  viol 0 cap 0  (58 s)
+  iter  15  Xi_d 9.1493  L/Lref 3.7880e-05  viol 0 cap 0  (58 s)
+  iter  16  Xi_d 9.1320  L/Lref 3.7720e-05  viol 0 cap 0  (60 s)
+  iter  17  Xi_d 9.1137  L/Lref 2.0005e-05  viol 0 cap 0  (62 s)
+  iter  18  Xi_d 9.1014  L/Lref 2.8195e-05  viol 0 cap 0  (62 s)
+  iter  19  Xi_d 9.0858  L/Lref 8.1079e-06  viol 0 cap 0  (61 s)
+  iter  20  Xi_d 9.0774  L/Lref 1.2423e-05  viol 0 cap 0  (60 s)
+  iter  21  Xi_d 9.0705  L/Lref 7.5022e-06  viol 0 cap 0  (61 s)
+  iter  22  Xi_d 9.0743  L/Lref 5.8114e-06  viol 0 cap 0  (59 s)
+  iter  23  Xi_d 9.0688  L/Lref 3.6278e-05  viol 0 cap 0  (59 s)
+  iter  24  Xi_d 9.0539  L/Lref 3.8053e-06  viol 0 cap 0  (59 s)
+  iter  25  Xi_d 9.0531  L/Lref 7.9044e-06  viol 0 cap 0  (58 s)
+(A) Ξ̂_d = 9.0831 ± 0.0510 (iterates 0.0506, ρ 0.95; target 0.0067); |Ξ̂ − 9|/SE = 1.63 → PASS
+(B) Canali fit on 8 points (C01,C06,C11,C16,C21,C26,C31,C36), start θ0, all 7 parameters free
+  iter   1  Xi_d 9.0000  L/Lref 5.7850e-03  viol 0 cap 0  (118 s)
+  iter   2  Xi_d 9.1290  L/Lref 5.1054e-03  viol 0 cap 0  (116 s)
+  iter   3  Xi_d 9.2204  L/Lref 4.5619e-03  viol 0 cap 0  (117 s)
+  iter   4  Xi_d 9.3011  L/Lref 4.3654e-03  viol 0 cap 0  (117 s)
+  iter   5  Xi_d 9.3457  L/Lref 4.1092e-03  viol 0 cap 0  (116 s)
+  iter   6  Xi_d 9.4267  L/Lref 3.9778e-03  viol 0 cap 0  (119 s)
+  iter   7  Xi_d 9.4830  L/Lref 3.9415e-03  viol 0 cap 0  (121 s)
+  iter   8  Xi_d 9.4998  L/Lref 3.4726e-03  viol 0 cap 0  (123 s)
+  iter   9  Xi_d 9.5340  L/Lref 3.3261e-03  viol 0 cap 0  (122 s)
+  iter  10  Xi_d 9.5675  L/Lref 3.3474e-03  viol 0 cap 0  (118 s)
+  iter  11  Xi_d 9.5875  L/Lref 3.2536e-03  viol 0 cap 0  (117 s)
+  iter  12  Xi_d 9.5719  L/Lref 3.2218e-03  viol 0 cap 0  (119 s)
+  iter  13  Xi_d 9.5801  L/Lref 2.7206e-03  viol 0 cap 0  (112 s)
+  iter  14  Xi_d 9.5891  L/Lref 2.3507e-03  viol 0 cap 0  (120 s)
+  iter  15  Xi_d 9.5952  L/Lref 2.4452e-03  viol 0 cap 0  (123 s)
+  iter  16  Xi_d 9.5916  L/Lref 2.4335e-03  viol 0 cap 0  (116 s)
+  iter  17  Xi_d 9.6048  L/Lref 2.2655e-03  viol 0 cap 0  (117 s)
+  iter  18  Xi_d 9.6382  L/Lref 2.3410e-03  viol 0 cap 0  (119 s)
+  iter  19  Xi_d 9.6471  L/Lref 2.1647e-03  viol 0 cap 0  (118 s)
+  iter  20  Xi_d 9.6399  L/Lref 2.0003e-03  viol 0 cap 0  (120 s)
+  iter  21  Xi_d 9.6111  L/Lref 2.1559e-03  viol 0 cap 0  (121 s)
+  iter  22  Xi_d 9.6044  L/Lref 2.0864e-03  viol 0 cap 0  (118 s)
+  iter  23  Xi_d 9.5907  L/Lref 1.9905e-03  viol 0 cap 0  (120 s)
+  iter  24  Xi_d 9.5902  L/Lref 1.7063e-03  viol 0 cap 0  (123 s)
+  iter  25  Xi_d 9.5871  L/Lref 1.7809e-03  viol 0 cap 0  (121 s)
+(B) L(θ0) = 1.2256e+12, L(θ̂) = 4.6785e+11 (cm/s)^2 with N = 50000 per field
+Saved calibration_*.csv
+
+== step: finalize (Thu Oct  8 12:19:03 UTC 2026) ==
+saved figures/fig_window.pdf
+┌ Warning: Assignment to `ok` in soft scope is ambiguous because a global variable by the same name exists: `ok` will be treated as a new local. Disambiguate by using `local ok` to suppress this warning or `global ok` to assign to the existing global variable.
+└ @ /home/user/IRIS-CODE/Section4/code/finalize.jl:52
+┌ Warning: Assignment to `s` in soft scope is ambiguous because a global variable by the same name exists: `s` will be treated as a new local. Disambiguate by using `local s` to suppress this warning or `global s` to assign to the existing global variable.
+└ @ /home/user/IRIS-CODE/Section4/code/finalize.jl:132
+  UNIT_TESTS_T01_T40           PASS       TEST SUITE SUMMARY: 40/40 PASS (threads = 4)
+  T0_WINDOW_SELECTION          FAIL       T0 = 16 ps, T = 24 ps; per-run T0(E): 001/1000: 1 PASS; 001/5000: 2 PASS; 001/10000: 2 PASS; 001/50000: 1 PASS; 111/1000: 12 PASS; 111/5000: 16 FAIL; 111/10000: 1 PASS; 111/50000: 1 PASS
+  GRADCHECK_STAGE_i            PASS       3 resolved field×param rows; max |z| = 2.65; 1/12 with |z| ≥ 1.96 (binomial p = 0.460)
+  RESOLUTION_STAGE_i           PASS       all 3 rows resolved
+  GRADCHECK_STAGE_ii           PASS       6 resolved field×param rows; max |z| = 1.45; 0/24 with |z| ≥ 1.96 (binomial p = 0.631)
+  RESOLUTION_STAGE_ii          PASS       all 6 rows resolved
+  GRADCHECK_STAGE_iii          PASS       13 resolved field×param rows; max |z| = 2.28; 1/52 with |z| ≥ 1.96 (binomial p = 0.521)
+  RESOLUTION_STAGE_iii         UNRESOLVED UNRESOLVED rows: 1000 V/cm DtK_g1 (SNR 0.77); 1000 V/cm DtK_g2 (SNR 0.22); 1000 V/cm DtK_f1 (SNR 2.3); 1000 V/cm DtK_f3 (SNR 0.9); 10000 V/cm DtK_f1 (SNR 1.08); 10000 V/cm DtK_f2 (SNR 2.7); 10000 V/cm DtK_f3 (SNR 1.0); 50000 V/cm DtK_f1 (SNR 0.37)
+  FD_STEP_AGREEMENT            PASS       max |z| = 2.25; 1/22 with |z| ≥ 1.96 (binomial p = 1.000)
+  TRIPLE_EQUIVALENCE           PASS       max |z| = 1.53; 0/22 with |z| ≥ 1.96 (binomial p = 0.625)
+  GAMMA_STAR_GUARD             PASS       stage_checks 0; transient 0; canali_comparison.csv 0; stage1_ratio.csv 0; calibration_synthetic.csv 0; calibration_canali.csv 0
+  ENERGY_CAP                   PASS       stage_checks 0; transient 0; canali_comparison.csv 0; stage1_ratio.csv 0; calibration_synthetic.csv 0; calibration_canali.csv 0
+  STAGE1_RATIO_PRECISION       PASS       3·SE = 0.1201
+  STAGE1_RATIO_AGREEMENT       PASS       1.7602 ± 0.0400 vs 1.7778
+  HEAVY_TAIL_DIAGNOSTICS       PASS       max top-10 share 0.0035; max kurtosis 25.4 (insert 10000 V/cm i Xi_d)
+  SE_CALIBRATION               PASS       3/35 CIs exclude 1 (binomial p = 0.254); median C_R 0.997, bootstrap 95% CI [0.952, 1.095]: consistent with calibrated SEs
+  CANALI_DATA_VALID            PASS       VALID (38 rows, direction <111>)
+  CANALI_VD_COMPARISON         FAIL       400: -5.0 % PASS; 1000: -10.2 % FAIL; 2000: -7.5 % PASS; 5000: -2.4 % PASS; 10000: 1.3 % PASS; 20000: 6.2 % PASS; 50000: 5.8 % PASS
+  CANALI_MU0                   PASS       sim 1357 ± 39 vs target 1491 ± 18 (-8.9 %); Table I stated 1450 (-6.4 %)
+  CANALI_VSAT                  PASS       sim 1.137e+07 ± 9.9e+04 vs target 1.047e+07 ± 2.3e+05 (+8.6 %); Table I stated 1.05e+07 (+8.3 %)
+  COST_7PARAM_E1000            INFO       score 6.9s, median WNV/score 1.00; rb 13.1s, median WNV/score 1.90; flip 29.0s, median WNV/score 11.48; insert 31.9s, median WNV/score 12.62; fd_h05 99.4s, median WNV/score 36.94
+  COST_7PARAM_E10000           INFO       score 7.3s, median WNV/score 1.00; rb 13.9s, median WNV/score 1.90; flip 30.4s, median WNV/score 19.85; insert 32.9s, median WNV/score 21.56; fd_h05 100.6s, median WNV/score 31.25
+  COST_7PARAM_E50000           INFO       score 7.2s, median WNV/score 1.00; rb 14.8s, median WNV/score 2.04; flip 31.6s, median WNV/score 39.56; insert 34.9s, median WNV/score 43.72; fd_h05 104.6s, median WNV/score 9.18
+  CALIBRATION_SYNTHETIC_XI     PASS       Ξ̂_d = 9.0831 ± 0.0510
+  CALIBRATION_CANALI           INFO       Xi_d 9.611; DtK_g1 0.5028; DtK_g2 0.803; DtK_g3 9.585; DtK_f1 0.3007; DtK_f2 1.987; DtK_f3 1.963; L(θ0) → L(θ̂): 1.226e+12 → 4.678e+11
+  INTEGRITY_HASHES             PASS       all 19 files MATCH
+OVERALL STATUS: NOT ALL PASS: T0_WINDOW_SELECTION=FAIL, RESOLUTION_STAGE_iii=UNRESOLVED, CANALI_VD_COMPARISON=FAIL
+
+== step: audit (Thu Oct  8 12:19:14 UTC 2026) ==
+--- 1. integrity (run-start manifest) ---
+  code/Manifest.toml                   MATCH    expected 96c95607724c… actual 96c95607724c…
+  code/Project.toml                    MATCH    expected 90f9141dbce5… actual 90f9141dbce5…
+  code/audit_claims.jl                 MATCH    expected 2007116874ec… actual 2007116874ec…
+  code/calibrate.jl                    MATCH    expected 646fc07d0b7c… actual 646fc07d0b7c…
+  code/calibrate_run.jl                MATCH    expected fb322ef8d4cf… actual fb322ef8d4cf…
+  code/digitise_canali.py              MATCH    expected 74807fc665cf… actual 74807fc665cf…
+  code/finalize.jl                     MATCH    expected 53c59d105f3c… actual 53c59d105f3c…
+  code/infra.jl                        MATCH    expected c138a6264619… actual c138a6264619…
+  code/make_figures.py                 MATCH    expected 9fcdce945ca5… actual 9fcdce945ca5…
+  code/run_stages.jl                   MATCH    expected 9a7ecf502b9b… actual 9a7ecf502b9b…
+  code/section4.jl                     MATCH    expected 57979b8a9ec7… actual 57979b8a9ec7…
+  code/targets.jl                      MATCH    expected 2de2d903fbbc… actual 2de2d903fbbc…
+  code/test/runtests.jl                MATCH    expected 4c3bbc44fbf9… actual 4c3bbc44fbf9…
+  code/toys.jl                         MATCH    expected fc16477858fe… actual fc16477858fe…
+  code/transient_vt.jl                 MATCH    expected 8608dc5b6cf2… actual 8608dc5b6cf2…
+  data/canali_300K.csv                 MATCH    expected a9c45ab20a92… actual a9c45ab20a92…
+  data/canali_digitisation_log.csv     MATCH    expected c888898227f2… actual c888898227f2…
+  data/canali_source/Canali_1975.pdf   MATCH    expected 304d3a8d45f6… actual 304d3a8d45f6…
+  outputs/PREREGISTERED_RULES.md       MATCH    expected a1355f2bc165… actual a1355f2bc165…
+--- 2. status agreement ---
+  26 rules compared; SUMMARY line: OVERALL STATUS: NOT ALL PASS: T0_WINDOW_SELECTION=FAIL, RESOLUTION_STAGE_iii=UNRESOLVED, CANALI_VD_COMPARISON=FAIL
+--- 3. recomputation from raw columns ---
+Audit: 268 checks, 0 mismatches → AUDIT PASS
+
+== end Thu Oct  8 12:19:16 UTC 2026 ==

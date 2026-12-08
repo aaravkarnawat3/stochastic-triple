@@ -1,0 +1,23 @@
+== Section 4 run Mon Sep 28 20:22:37 IST 2026 ==
+julia version 1.13.1
+threads: auto   N: 20000
+Status `~/Desktop/Section4/code/Project.toml`
+⌅ [f6369f11] ForwardDiff v0.10.39
+  [10745b16] Statistics v1.11.5
+  [de0858da] Printf v1.11.0
+  [9a3f8284] Random v1.11.0
+Info Packages marked with ⌅ have new versions available but compatibility constraints restrict them from upgrading. To see why use `status --outdated`
+== 4.13 unit tests ==
+4.13: all assertions passed
+== 4.10-4.12 stages and 4.11 Canali ==
+stage i   E =      100 V/cm  v = 2.6919e+03 m/s  triple = -6.8927e+02  FD = -6.8099e+02  z = -0.01  viol = 0  cap = 0  PASS
+stage ii  E =     1000 V/cm  v = 1.8697e+04 m/s  triple = -1.9747e+03  FD = -2.9423e+03  z = +1.33  viol = 0  cap = 0  PASS
+stage ii  E =    10000 V/cm  v = 7.4353e+04 m/s  triple = -5.1938e+03  FD = -6.1589e+03  z = +1.04  viol = 0  cap = 0  PASS
+stage iii E =      100 V/cm  v = 2.1820e+03 m/s  triple = -7.9479e+02  FD = -2.9704e+02  z = -0.93  viol = 0  cap = 0  PASS
+stage iii E =      500 V/cm  v = 8.8415e+03 m/s  triple = -1.7295e+03  FD = -6.3357e+02  z = -1.48  viol = 0  cap = 0  PASS
+stage iii E =     1000 V/cm  v = 1.6831e+04 m/s  triple = -2.7369e+03  FD = -2.2362e+03  z = -0.62  viol = 0  cap = 0  PASS
+stage iii E =     5000 V/cm  v = 5.1046e+04 m/s  triple = -5.1068e+03  FD = -5.0193e+03  z = -0.09  viol = 0  cap = 0  PASS
+stage iii E =    10000 V/cm  v = 6.8054e+04 m/s  triple = -7.0747e+03  FD = -4.8686e+03  z = -1.93  viol = 0  cap = 0  PASS
+stage iii E =    50000 V/cm  v = 8.6192e+04 m/s  triple = -2.2582e+03  FD = -3.9373e+03  z = +0.83  viol = 0  cap = 0  PASS
+Canali: mu0 = 2182.0 cm^2/Vs, vsat = 8.619e+06 cm/s  FAIL
+SOME CHECKS FAILED: record the misses, do not re-run until they pass

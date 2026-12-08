@@ -1,0 +1,9 @@
+quantity,simulated,target,pass
+mu0_cm2Vs,2182.0,1400,FAIL
+vsat_cms,8.6192e+06,1.0e7,FAIL
+vd_cms_at_100_Vcm,2.1820e+05,,
+vd_cms_at_500_Vcm,8.8415e+05,,
+vd_cms_at_1000_Vcm,1.6831e+06,,
+vd_cms_at_5000_Vcm,5.1046e+06,,
+vd_cms_at_10000_Vcm,6.8054e+06,,
+vd_cms_at_50000_Vcm,8.6192e+06,,

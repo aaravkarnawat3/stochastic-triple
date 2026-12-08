@@ -1,0 +1,269 @@
+claim_id,source,quoted,recomputed,rel_diff,status
+INTEGRITY,outputs/logs/manifest_20261008_130101.txt,21,21,0,MATCH
+STATUS_GAMMA_STAR_GUARD,rule_status/SUMMARY/tex,PASS,PASS/PASS,0,MATCH
+STATUS_GRADCHECK_STAGE_iii,rule_status/SUMMARY/tex,PASS,PASS/PASS,0,MATCH
+STATUS_COST_7PARAM_E50000,rule_status/SUMMARY/tex,INFO,INFO/INFO,0,MATCH
+STATUS_GRADCHECK_STAGE_ii,rule_status/SUMMARY/tex,PASS,PASS/PASS,0,MATCH
+STATUS_RESOLUTION_STAGE_ii,rule_status/SUMMARY/tex,PASS,PASS/PASS,0,MATCH
+STATUS_INTEGRITY_HASHES,rule_status/SUMMARY/tex,PASS,PASS/PASS,0,MATCH
+STATUS_ENERGY_CAP,rule_status/SUMMARY/tex,PASS,PASS/PASS,0,MATCH
+STATUS_STAGE1_RATIO_AGREEMENT,rule_status/SUMMARY/tex,PASS,PASS/PASS,0,MATCH
+STATUS_CALIBRATION_SYNTHETIC_XI,rule_status/SUMMARY/tex,PASS,PASS/PASS,0,MATCH
+STATUS_UNIT_TESTS_T01_T40,rule_status/SUMMARY/tex,PASS,PASS/PASS,0,MATCH
+STATUS_HEAVY_TAIL_DIAGNOSTICS,rule_status/SUMMARY/tex,PASS,PASS/PASS,0,MATCH
+STATUS_SE_CALIBRATION,rule_status/SUMMARY/tex,PASS,PASS/PASS,0,MATCH
+STATUS_CANALI_VSAT,rule_status/SUMMARY/tex,PASS,PASS/PASS,0,MATCH
+STATUS_GRADCHECK_STAGE_i,rule_status/SUMMARY/tex,PASS,PASS/PASS,0,MATCH
+STATUS_FD_STEP_AGREEMENT,rule_status/SUMMARY/tex,PASS,PASS/PASS,0,MATCH
+STATUS_COST_7PARAM_E1000,rule_status/SUMMARY/tex,INFO,INFO/INFO,0,MATCH
+STATUS_CANALI_VD_COMPARISON,rule_status/SUMMARY/tex,FAIL,FAIL/FAIL,0,MATCH
+STATUS_CANALI_DATA_VALID,rule_status/SUMMARY/tex,PASS,PASS/PASS,0,MATCH
+STATUS_RESOLUTION_STAGE_iii,rule_status/SUMMARY/tex,UNRESOLVED,UNRESOLVED/UNRESOLVED,0,MATCH
+STATUS_CANALI_MU0,rule_status/SUMMARY/tex,PASS,PASS/PASS,0,MATCH
+STATUS_T0_WINDOW_SELECTION,rule_status/SUMMARY/tex,FAIL,FAIL/FAIL,0,MATCH
+STATUS_STAGE1_RATIO_PRECISION,rule_status/SUMMARY/tex,PASS,PASS/PASS,0,MATCH
+STATUS_CALIBRATION_CANALI,rule_status/SUMMARY/tex,INFO,INFO/INFO,0,MATCH
+STATUS_TRIPLE_EQUIVALENCE,rule_status/SUMMARY/tex,PASS,PASS/PASS,0,MATCH
+STATUS_COST_7PARAM_E10000,rule_status/SUMMARY/tex,INFO,INFO/INFO,0,MATCH
+STATUS_RESOLUTION_STAGE_i,rule_status/SUMMARY/tex,PASS,PASS/PASS,0,MATCH
+z_flip_fd i/1000/Xi_d,stage_checks.csv,0.707495,0.70749,6.62631e-06,MATCH
+z_insert_fd i/1000/Xi_d,stage_checks.csv,-0.169439,-0.169445,3.30207e-05,MATCH
+z_score_fd i/1000/Xi_d,stage_checks.csv,0.0652768,0.0652623,0.000222872,MATCH
+z_rb_fd i/1000/Xi_d,stage_checks.csv,0.0497669,0.0497612,0.000113835,MATCH
+z_steps i/1000/Xi_d,stage_checks.csv,-0.387069,-0.38705,4.97443e-05,MATCH
+z_flip_insert i/1000/Xi_d,stage_checks.csv,0.620332,0.620332,3.46443e-07,MATCH
+snr_fd i/1000/Xi_d,stage_checks.csv,29.6267,29.6267,1.09153e-06,MATCH
+row_status i/1000/Xi_d,stage_checks.csv,PASS,PASS,0,MATCH
+z_flip_fd i/3000/Xi_d,stage_checks.csv,1.03085,1.03085,4.23773e-07,MATCH
+z_insert_fd i/3000/Xi_d,stage_checks.csv,2.64633,2.64634,1.92323e-06,MATCH
+z_score_fd i/3000/Xi_d,stage_checks.csv,1.51213,1.51213,1.79632e-06,MATCH
+z_rb_fd i/3000/Xi_d,stage_checks.csv,1.61573,1.61575,1.06737e-05,MATCH
+z_steps i/3000/Xi_d,stage_checks.csv,-0.270081,-0.270105,8.73804e-05,MATCH
+z_flip_insert i/3000/Xi_d,stage_checks.csv,-1.14627,-1.14627,2.59732e-06,MATCH
+snr_fd i/3000/Xi_d,stage_checks.csv,23.4675,23.4676,2.67607e-06,MATCH
+row_status i/3000/Xi_d,stage_checks.csv,PASS,PASS,0,MATCH
+z_flip_fd i/10000/Xi_d,stage_checks.csv,-0.135698,-0.135699,8.27858e-06,MATCH
+z_insert_fd i/10000/Xi_d,stage_checks.csv,-1.55649,-1.55649,3.0942e-06,MATCH
+z_score_fd i/10000/Xi_d,stage_checks.csv,0.768811,0.768803,1.03876e-05,MATCH
+z_rb_fd i/10000/Xi_d,stage_checks.csv,1.18012,1.18011,9.39988e-06,MATCH
+z_steps i/10000/Xi_d,stage_checks.csv,0.174017,0.174035,0.00010332,MATCH
+z_flip_insert i/10000/Xi_d,stage_checks.csv,1.00637,1.00637,1.71405e-06,MATCH
+snr_fd i/10000/Xi_d,stage_checks.csv,13.4174,13.4173,5.06731e-06,MATCH
+row_status i/10000/Xi_d,stage_checks.csv,PASS,PASS,0,MATCH
+z_flip_fd ii/1000/Xi_d,stage_checks.csv,0.206133,0.206127,3.0782e-05,MATCH
+z_insert_fd ii/1000/Xi_d,stage_checks.csv,-0.333208,-0.333215,2.07356e-05,MATCH
+z_score_fd ii/1000/Xi_d,stage_checks.csv,-0.201363,-0.201351,6.17952e-05,MATCH
+z_rb_fd ii/1000/Xi_d,stage_checks.csv,-0.197862,-0.197848,7.04075e-05,MATCH
+z_steps ii/1000/Xi_d,stage_checks.csv,-1.64833,-1.6483,1.60896e-05,MATCH
+z_flip_insert ii/1000/Xi_d,stage_checks.csv,0.385339,0.385339,7.08063e-07,MATCH
+snr_fd ii/1000/Xi_d,stage_checks.csv,28.7486,28.7486,1.02474e-06,MATCH
+row_status ii/1000/Xi_d,stage_checks.csv,PASS,PASS,0,MATCH
+z_flip_fd ii/1000/DtK_g3,stage_checks.csv,-0.778652,-0.778651,1.50665e-06,MATCH
+z_insert_fd ii/1000/DtK_g3,stage_checks.csv,0.297589,0.297587,8.00755e-06,MATCH
+z_score_fd ii/1000/DtK_g3,stage_checks.csv,-0.787768,-0.787773,6.94249e-06,MATCH
+z_rb_fd ii/1000/DtK_g3,stage_checks.csv,-0.769462,-0.769466,4.96148e-06,MATCH
+z_steps ii/1000/DtK_g3,stage_checks.csv,0.628014,0.628015,1.77312e-06,MATCH
+z_flip_insert ii/1000/DtK_g3,stage_checks.csv,-0.779171,-0.779168,3.3894e-06,MATCH
+snr_fd ii/1000/DtK_g3,stage_checks.csv,11.8117,11.8117,3.27812e-07,MATCH
+row_status ii/1000/DtK_g3,stage_checks.csv,PASS,PASS,0,MATCH
+z_flip_fd ii/10000/Xi_d,stage_checks.csv,0.48803,0.488039,1.86967e-05,MATCH
+z_insert_fd ii/10000/Xi_d,stage_checks.csv,-1.31736,-1.31736,1.79471e-06,MATCH
+z_score_fd ii/10000/Xi_d,stage_checks.csv,-0.652289,-0.652248,6.306e-05,MATCH
+z_rb_fd ii/10000/Xi_d,stage_checks.csv,-0.688764,-0.688763,1.05551e-06,MATCH
+z_steps ii/10000/Xi_d,stage_checks.csv,1.10501,1.10493,7.10049e-05,MATCH
+z_flip_insert ii/10000/Xi_d,stage_checks.csv,1.2886,1.2886,1.17242e-06,MATCH
+snr_fd ii/10000/Xi_d,stage_checks.csv,103.321,103.321,1.78829e-06,MATCH
+row_status ii/10000/Xi_d,stage_checks.csv,PASS,PASS,0,MATCH
+z_flip_fd ii/10000/DtK_g3,stage_checks.csv,-1.45049,-1.4505,4.07368e-06,MATCH
+z_insert_fd ii/10000/DtK_g3,stage_checks.csv,-0.33865,-0.338649,2.66416e-06,MATCH
+z_score_fd ii/10000/DtK_g3,stage_checks.csv,-0.382869,-0.38287,2.28754e-06,MATCH
+z_rb_fd ii/10000/DtK_g3,stage_checks.csv,-0.426033,-0.426036,7.36018e-06,MATCH
+z_steps ii/10000/DtK_g3,stage_checks.csv,-0.928602,-0.928599,2.84943e-06,MATCH
+z_flip_insert ii/10000/DtK_g3,stage_checks.csv,-0.788333,-0.788341,1.04427e-05,MATCH
+snr_fd ii/10000/DtK_g3,stage_checks.csv,15.5115,15.5115,4.99507e-07,MATCH
+row_status ii/10000/DtK_g3,stage_checks.csv,PASS,PASS,0,MATCH
+z_flip_fd ii/50000/Xi_d,stage_checks.csv,-0.678571,-0.678578,9.93912e-06,MATCH
+z_insert_fd ii/50000/Xi_d,stage_checks.csv,1.09575,1.09575,4.28169e-06,MATCH
+z_score_fd ii/50000/Xi_d,stage_checks.csv,1.3449,1.34488,1.32901e-05,MATCH
+z_rb_fd ii/50000/Xi_d,stage_checks.csv,1.33599,1.33597,1.3603e-05,MATCH
+z_steps ii/50000/Xi_d,stage_checks.csv,-1.48254,-1.48255,1.0092e-05,MATCH
+z_flip_insert ii/50000/Xi_d,stage_checks.csv,-1.25854,-1.25854,5.62697e-07,MATCH
+snr_fd ii/50000/Xi_d,stage_checks.csv,146.03,146.03,2.47127e-07,MATCH
+row_status ii/50000/Xi_d,stage_checks.csv,PASS,PASS,0,MATCH
+z_flip_fd ii/50000/DtK_g3,stage_checks.csv,-0.48574,-0.485738,4.20007e-06,MATCH
+z_insert_fd ii/50000/DtK_g3,stage_checks.csv,-0.548386,-0.548399,2.35774e-05,MATCH
+z_score_fd ii/50000/DtK_g3,stage_checks.csv,-0.63042,-0.630424,6.67545e-06,MATCH
+z_rb_fd ii/50000/DtK_g3,stage_checks.csv,-0.662112,-0.662124,1.77306e-05,MATCH
+z_steps ii/50000/DtK_g3,stage_checks.csv,-1.35088,-1.35075,9.63927e-05,MATCH
+z_flip_insert ii/50000/DtK_g3,stage_checks.csv,0.0450648,0.0450752,0.000229904,MATCH
+snr_fd ii/50000/DtK_g3,stage_checks.csv,129.519,129.52,4.53533e-06,MATCH
+row_status ii/50000/DtK_g3,stage_checks.csv,PASS,PASS,0,MATCH
+z_flip_fd iii/1000/Xi_d,stage_checks.csv,0.277936,0.277936,2.4657e-07,MATCH
+z_insert_fd iii/1000/Xi_d,stage_checks.csv,-0.145788,-0.145788,2.12974e-06,MATCH
+z_score_fd iii/1000/Xi_d,stage_checks.csv,0.852399,0.852408,1.02212e-05,MATCH
+z_rb_fd iii/1000/Xi_d,stage_checks.csv,0.900136,0.900149,1.47174e-05,MATCH
+z_steps iii/1000/Xi_d,stage_checks.csv,-0.519994,-0.519982,2.26146e-05,MATCH
+z_flip_insert iii/1000/Xi_d,stage_checks.csv,0.302095,0.302095,8.69819e-07,MATCH
+snr_fd iii/1000/Xi_d,stage_checks.csv,16.9921,16.9921,1.15584e-06,MATCH
+row_status iii/1000/Xi_d,stage_checks.csv,PASS,PASS,0,MATCH
+z_flip_fd iii/1000/DtK_g1,stage_checks.csv,-0.636259,-0.636261,2.86032e-06,MATCH
+z_insert_fd iii/1000/DtK_g1,stage_checks.csv,-1.63672,-1.63672,6.88882e-07,MATCH
+z_score_fd iii/1000/DtK_g1,stage_checks.csv,-2.70779,-2.7078,2.85939e-06,MATCH
+z_rb_fd iii/1000/DtK_g1,stage_checks.csv,-2.70183,-2.70184,4.46502e-06,MATCH
+z_steps iii/1000/DtK_g1,stage_checks.csv,-0.537436,-0.537436,5.18567e-07,MATCH
+z_flip_insert iii/1000/DtK_g1,stage_checks.csv,1.30166,1.30166,2.15686e-06,MATCH
+snr_fd iii/1000/DtK_g1,stage_checks.csv,0.765514,0.765516,2.89852e-06,MATCH
+row_status iii/1000/DtK_g1,stage_checks.csv,UNRESOLVED (SNR_FD = 0.77 < 3),UNRESOLVED,0,MATCH
+z_flip_fd iii/1000/DtK_g2,stage_checks.csv,-0.0691723,-0.0691724,1.7124e-06,MATCH
+z_insert_fd iii/1000/DtK_g2,stage_checks.csv,-1.16609,-1.1661,6.28647e-06,MATCH
+z_score_fd iii/1000/DtK_g2,stage_checks.csv,-0.579598,-0.579598,6.89756e-07,MATCH
+z_rb_fd iii/1000/DtK_g2,stage_checks.csv,-0.572356,-0.572356,4.98944e-07,MATCH
+z_steps iii/1000/DtK_g2,stage_checks.csv,-0.945717,-0.945715,2.39439e-06,MATCH
+z_flip_insert iii/1000/DtK_g2,stage_checks.csv,1.37308,1.37308,1.91095e-06,MATCH
+snr_fd iii/1000/DtK_g2,stage_checks.csv,0.224112,0.224112,1.2752e-06,MATCH
+row_status iii/1000/DtK_g2,stage_checks.csv,UNRESOLVED (SNR_FD = 0.22 < 3),UNRESOLVED,0,MATCH
+z_flip_fd iii/1000/DtK_g3,stage_checks.csv,0.518134,0.518134,1.04019e-08,MATCH
+z_insert_fd iii/1000/DtK_g3,stage_checks.csv,0.989725,0.989724,1.24864e-06,MATCH
+z_score_fd iii/1000/DtK_g3,stage_checks.csv,0.875061,0.875061,7.87964e-08,MATCH
+z_rb_fd iii/1000/DtK_g3,stage_checks.csv,0.968668,0.968664,3.64729e-06,MATCH
+z_steps iii/1000/DtK_g3,stage_checks.csv,0.0458857,0.0458888,6.73639e-05,MATCH
+z_flip_insert iii/1000/DtK_g3,stage_checks.csv,-0.338106,-0.338106,6.60306e-07,MATCH
+snr_fd iii/1000/DtK_g3,stage_checks.csv,6.41854,6.41853,1.07241e-06,MATCH
+row_status iii/1000/DtK_g3,stage_checks.csv,PASS,PASS,0,MATCH
+z_flip_fd iii/1000/DtK_f1,stage_checks.csv,1.61119,1.61119,6.3451e-07,MATCH
+z_insert_fd iii/1000/DtK_f1,stage_checks.csv,1.92474,1.92475,2.73708e-06,MATCH
+z_score_fd iii/1000/DtK_f1,stage_checks.csv,1.15756,1.15757,6.11909e-06,MATCH
+z_rb_fd iii/1000/DtK_f1,stage_checks.csv,1.16219,1.16219,7.80693e-07,MATCH
+z_steps iii/1000/DtK_f1,stage_checks.csv,-1.09024,-1.09024,1.6718e-06,MATCH
+z_flip_insert iii/1000/DtK_f1,stage_checks.csv,-0.569199,-0.569196,5.85831e-06,MATCH
+snr_fd iii/1000/DtK_f1,stage_checks.csv,2.29895,2.29895,1.45723e-06,MATCH
+row_status iii/1000/DtK_f1,stage_checks.csv,UNRESOLVED (SNR_FD = 2.30 < 3),UNRESOLVED,0,MATCH
+z_flip_fd iii/1000/DtK_f2,stage_checks.csv,0.63837,0.63837,1.29923e-07,MATCH
+z_insert_fd iii/1000/DtK_f2,stage_checks.csv,-0.17286,-0.172853,4.00999e-05,MATCH
+z_score_fd iii/1000/DtK_f2,stage_checks.csv,1.05882,1.05882,6.65597e-07,MATCH
+z_rb_fd iii/1000/DtK_f2,stage_checks.csv,1.09307,1.09307,1.48108e-06,MATCH
+z_steps iii/1000/DtK_f2,stage_checks.csv,-1.31659,-1.31659,3.93039e-07,MATCH
+z_flip_insert iii/1000/DtK_f2,stage_checks.csv,0.665288,0.665282,8.56545e-06,MATCH
+snr_fd iii/1000/DtK_f2,stage_checks.csv,3.90962,3.90962,8.7229e-07,MATCH
+row_status iii/1000/DtK_f2,stage_checks.csv,PASS,PASS,0,MATCH
+z_flip_fd iii/1000/DtK_f3,stage_checks.csv,-1.22861,-1.22861,8.98537e-07,MATCH
+z_insert_fd iii/1000/DtK_f3,stage_checks.csv,-0.677209,-0.677208,8.80285e-07,MATCH
+z_score_fd iii/1000/DtK_f3,stage_checks.csv,-0.577446,-0.577446,6.48007e-07,MATCH
+z_rb_fd iii/1000/DtK_f3,stage_checks.csv,-0.55265,-0.552649,1.43021e-06,MATCH
+z_steps iii/1000/DtK_f3,stage_checks.csv,1.1825,1.1825,1.50053e-06,MATCH
+z_flip_insert iii/1000/DtK_f3,stage_checks.csv,-0.543446,-0.543446,8.35851e-07,MATCH
+snr_fd iii/1000/DtK_f3,stage_checks.csv,0.90474,0.90474,2.57676e-07,MATCH
+row_status iii/1000/DtK_f3,stage_checks.csv,UNRESOLVED (SNR_FD = 0.90 < 3),UNRESOLVED,0,MATCH
+z_flip_fd iii/10000/Xi_d,stage_checks.csv,0.233118,0.233123,2.03632e-05,MATCH
+z_insert_fd iii/10000/Xi_d,stage_checks.csv,0.519275,0.519274,1.49939e-06,MATCH
+z_score_fd iii/10000/Xi_d,stage_checks.csv,-0.60541,-0.605417,1.09222e-05,MATCH
+z_rb_fd iii/10000/Xi_d,stage_checks.csv,-0.80947,-0.809429,5.01934e-05,MATCH
+z_steps iii/10000/Xi_d,stage_checks.csv,0.922914,0.922903,1.19166e-05,MATCH
+z_flip_insert iii/10000/Xi_d,stage_checks.csv,-0.2054,-0.205396,1.77917e-05,MATCH
+snr_fd iii/10000/Xi_d,stage_checks.csv,47.9779,47.9779,2.22e-07,MATCH
+row_status iii/10000/Xi_d,stage_checks.csv,PASS,PASS,0,MATCH
+z_flip_fd iii/10000/DtK_g1,stage_checks.csv,0.191736,0.191733,1.36612e-05,MATCH
+z_insert_fd iii/10000/DtK_g1,stage_checks.csv,0.587474,0.587472,3.50105e-06,MATCH
+z_score_fd iii/10000/DtK_g1,stage_checks.csv,1.07846,1.07846,2.41787e-06,MATCH
+z_rb_fd iii/10000/DtK_g1,stage_checks.csv,1.05142,1.05142,2.82525e-06,MATCH
+z_steps iii/10000/DtK_g1,stage_checks.csv,-0.498298,-0.498298,2.50365e-07,MATCH
+z_flip_insert iii/10000/DtK_g1,stage_checks.csv,-0.476397,-0.476398,2.59389e-06,MATCH
+snr_fd iii/10000/DtK_g1,stage_checks.csv,4.02247,4.02246,2.36737e-06,MATCH
+row_status iii/10000/DtK_g1,stage_checks.csv,PASS,PASS,0,MATCH
+z_flip_fd iii/10000/DtK_g2,stage_checks.csv,0.90929,0.909285,5.78394e-06,MATCH
+z_insert_fd iii/10000/DtK_g2,stage_checks.csv,1.35605,1.35605,1.82195e-06,MATCH
+z_score_fd iii/10000/DtK_g2,stage_checks.csv,1.08273,1.08273,2.40406e-06,MATCH
+z_rb_fd iii/10000/DtK_g2,stage_checks.csv,1.05349,1.05349,2.2553e-06,MATCH
+z_steps iii/10000/DtK_g2,stage_checks.csv,-0.929243,-0.929244,1.49966e-06,MATCH
+z_flip_insert iii/10000/DtK_g2,stage_checks.csv,-0.512183,-0.512188,9.37868e-06,MATCH
+snr_fd iii/10000/DtK_g2,stage_checks.csv,4.6793,4.67929,1.16697e-06,MATCH
+row_status iii/10000/DtK_g2,stage_checks.csv,PASS,PASS,0,MATCH
+z_flip_fd iii/10000/DtK_g3,stage_checks.csv,0.267885,0.267887,6.55702e-06,MATCH
+z_insert_fd iii/10000/DtK_g3,stage_checks.csv,0.462677,0.462677,5.70183e-07,MATCH
+z_score_fd iii/10000/DtK_g3,stage_checks.csv,1.8524,1.85241,3.07042e-06,MATCH
+z_rb_fd iii/10000/DtK_g3,stage_checks.csv,1.61065,1.61065,2.17413e-06,MATCH
+z_steps iii/10000/DtK_g3,stage_checks.csv,-0.45155,-0.45155,8.14967e-07,MATCH
+z_flip_insert iii/10000/DtK_g3,stage_checks.csv,-0.139416,-0.139415,4.0364e-06,MATCH
+snr_fd iii/10000/DtK_g3,stage_checks.csv,11.3874,11.3874,2.52813e-06,MATCH
+row_status iii/10000/DtK_g3,stage_checks.csv,PASS,PASS,0,MATCH
+z_flip_fd iii/10000/DtK_f1,stage_checks.csv,0.337361,0.33736,4.19149e-06,MATCH
+z_insert_fd iii/10000/DtK_f1,stage_checks.csv,-0.267633,-0.267633,7.32496e-07,MATCH
+z_score_fd iii/10000/DtK_f1,stage_checks.csv,0.485923,0.485923,3.07626e-07,MATCH
+z_rb_fd iii/10000/DtK_f1,stage_checks.csv,0.467444,0.467443,1.67228e-06,MATCH
+z_steps iii/10000/DtK_f1,stage_checks.csv,1.27516,1.27516,2.61239e-06,MATCH
+z_flip_insert iii/10000/DtK_f1,stage_checks.csv,0.974513,0.974511,1.56521e-06,MATCH
+snr_fd iii/10000/DtK_f1,stage_checks.csv,1.07665,1.07665,5.78004e-07,MATCH
+row_status iii/10000/DtK_f1,stage_checks.csv,UNRESOLVED (SNR_FD = 1.08 < 3),UNRESOLVED,0,MATCH
+z_flip_fd iii/10000/DtK_f2,stage_checks.csv,0.0346705,0.0346707,6.73373e-06,MATCH
+z_insert_fd iii/10000/DtK_f2,stage_checks.csv,1.08659,1.08659,4.53934e-06,MATCH
+z_score_fd iii/10000/DtK_f2,stage_checks.csv,-0.677283,-0.677288,7.78905e-06,MATCH
+z_rb_fd iii/10000/DtK_f2,stage_checks.csv,-0.762263,-0.762264,1.53345e-06,MATCH
+z_steps iii/10000/DtK_f2,stage_checks.csv,0.486062,0.486058,7.63314e-06,MATCH
+z_flip_insert iii/10000/DtK_f2,stage_checks.csv,-0.810105,-0.810105,3.46716e-07,MATCH
+snr_fd iii/10000/DtK_f2,stage_checks.csv,2.69585,2.69585,1.79456e-06,MATCH
+row_status iii/10000/DtK_f2,stage_checks.csv,UNRESOLVED (SNR_FD = 2.70 < 3),UNRESOLVED,0,MATCH
+z_flip_fd iii/10000/DtK_f3,stage_checks.csv,-1.75766,-1.75766,1.04391e-06,MATCH
+z_insert_fd iii/10000/DtK_f3,stage_checks.csv,-0.380043,-0.380044,2.40718e-06,MATCH
+z_score_fd iii/10000/DtK_f3,stage_checks.csv,-1.50957,-1.50957,3.07325e-06,MATCH
+z_rb_fd iii/10000/DtK_f3,stage_checks.csv,-1.57409,-1.5741,3.56272e-06,MATCH
+z_steps iii/10000/DtK_f3,stage_checks.csv,2.0699,2.0699,1.40162e-06,MATCH
+z_flip_insert iii/10000/DtK_f3,stage_checks.csv,-1.1822,-1.1822,2.51696e-07,MATCH
+snr_fd iii/10000/DtK_f3,stage_checks.csv,0.999539,0.999538,5.4255e-07,MATCH
+row_status iii/10000/DtK_f3,stage_checks.csv,UNRESOLVED (SNR_FD = 1.00 < 3),UNRESOLVED,0,MATCH
+z_flip_fd iii/50000/Xi_d,stage_checks.csv,-0.198964,-0.198969,2.44968e-05,MATCH
+z_insert_fd iii/50000/Xi_d,stage_checks.csv,0.949331,0.949326,5.26403e-06,MATCH
+z_score_fd iii/50000/Xi_d,stage_checks.csv,0.933248,0.933262,1.47883e-05,MATCH
+z_rb_fd iii/50000/Xi_d,stage_checks.csv,0.888912,0.888902,1.13028e-05,MATCH
+z_steps iii/50000/Xi_d,stage_checks.csv,-2.25189,-2.25188,6.62906e-06,MATCH
+z_flip_insert iii/50000/Xi_d,stage_checks.csv,-0.815008,-0.815008,1.28971e-07,MATCH
+snr_fd iii/50000/Xi_d,stage_checks.csv,61.7014,61.7014,6.80334e-07,MATCH
+row_status iii/50000/Xi_d,stage_checks.csv,PASS,PASS,0,MATCH
+z_flip_fd iii/50000/DtK_g1,stage_checks.csv,-1.59046,-1.59046,3.4892e-07,MATCH
+z_insert_fd iii/50000/DtK_g1,stage_checks.csv,0.0629928,0.0629886,6.73083e-05,MATCH
+z_score_fd iii/50000/DtK_g1,stage_checks.csv,-0.91775,-0.917751,1.63093e-06,MATCH
+z_rb_fd iii/50000/DtK_g1,stage_checks.csv,-0.926256,-0.926262,6.5356e-06,MATCH
+z_steps iii/50000/DtK_g1,stage_checks.csv,1.2657,1.2657,2.10537e-07,MATCH
+z_flip_insert iii/50000/DtK_g1,stage_checks.csv,-1.52768,-1.52768,6.89175e-07,MATCH
+snr_fd iii/50000/DtK_g1,stage_checks.csv,3.55556,3.55556,8.61152e-07,MATCH
+row_status iii/50000/DtK_g1,stage_checks.csv,PASS,PASS,0,MATCH
+z_flip_fd iii/50000/DtK_g2,stage_checks.csv,-1.45083,-1.45084,3.88737e-06,MATCH
+z_insert_fd iii/50000/DtK_g2,stage_checks.csv,-1.07621,-1.07621,1.38943e-06,MATCH
+z_score_fd iii/50000/DtK_g2,stage_checks.csv,0.465989,0.465986,6.82517e-06,MATCH
+z_rb_fd iii/50000/DtK_g2,stage_checks.csv,0.456829,0.45682,2.00581e-05,MATCH
+z_steps iii/50000/DtK_g2,stage_checks.csv,0.59247,0.592469,1.69447e-06,MATCH
+z_flip_insert iii/50000/DtK_g2,stage_checks.csv,-0.326675,-0.326682,1.99735e-05,MATCH
+snr_fd iii/50000/DtK_g2,stage_checks.csv,3.93729,3.93728,2.65493e-06,MATCH
+row_status iii/50000/DtK_g2,stage_checks.csv,PASS,PASS,0,MATCH
+z_flip_fd iii/50000/DtK_g3,stage_checks.csv,0.391124,0.391125,2.40769e-06,MATCH
+z_insert_fd iii/50000/DtK_g3,stage_checks.csv,0.923162,0.923167,4.87894e-06,MATCH
+z_score_fd iii/50000/DtK_g3,stage_checks.csv,-0.438051,-0.438025,5.89142e-05,MATCH
+z_rb_fd iii/50000/DtK_g3,stage_checks.csv,-0.500657,-0.50063,5.29772e-05,MATCH
+z_steps iii/50000/DtK_g3,stage_checks.csv,-0.336886,-0.336938,0.000154517,MATCH
+z_flip_insert iii/50000/DtK_g3,stage_checks.csv,-0.376955,-0.376958,9.00746e-06,MATCH
+snr_fd iii/50000/DtK_g3,stage_checks.csv,20.462,20.4619,3.27795e-06,MATCH
+row_status iii/50000/DtK_g3,stage_checks.csv,PASS,PASS,0,MATCH
+z_flip_fd iii/50000/DtK_f1,stage_checks.csv,-1.6092,-1.6092,3.82826e-07,MATCH
+z_insert_fd iii/50000/DtK_f1,stage_checks.csv,0.281859,0.281858,3.22883e-06,MATCH
+z_score_fd iii/50000/DtK_f1,stage_checks.csv,-0.672889,-0.67289,1.7303e-06,MATCH
+z_rb_fd iii/50000/DtK_f1,stage_checks.csv,-0.678949,-0.678951,2.56363e-06,MATCH
+z_steps iii/50000/DtK_f1,stage_checks.csv,1.39905,1.39905,3.47477e-06,MATCH
+z_flip_insert iii/50000/DtK_f1,stage_checks.csv,-2.10623,-2.10622,2.6993e-06,MATCH
+snr_fd iii/50000/DtK_f1,stage_checks.csv,0.371575,0.371576,3.00394e-06,MATCH
+row_status iii/50000/DtK_f1,stage_checks.csv,UNRESOLVED (SNR_FD = 0.37 < 3),UNRESOLVED,0,MATCH
+z_flip_fd iii/50000/DtK_f2,stage_checks.csv,-2.28211,-2.2821,5.86588e-06,MATCH
+z_insert_fd iii/50000/DtK_f2,stage_checks.csv,-0.627141,-0.62714,1.96123e-06,MATCH
+z_score_fd iii/50000/DtK_f2,stage_checks.csv,-0.856743,-0.856722,2.41592e-05,MATCH
+z_rb_fd iii/50000/DtK_f2,stage_checks.csv,-0.883155,-0.883153,2.29764e-06,MATCH
+z_steps iii/50000/DtK_f2,stage_checks.csv,-0.973324,-0.973332,8.07652e-06,MATCH
+z_flip_insert iii/50000/DtK_f2,stage_checks.csv,-1.1827,-1.18269,4.75209e-06,MATCH
+snr_fd iii/50000/DtK_f2,stage_checks.csv,7.23027,7.23024,4.11187e-06,MATCH
+row_status iii/50000/DtK_f2,stage_checks.csv,PASS,PASS,0,MATCH
+z_flip_fd iii/50000/DtK_f3,stage_checks.csv,-0.0302179,-0.0302245,0.000217282,MATCH
+z_insert_fd iii/50000/DtK_f3,stage_checks.csv,0.198492,0.198492,8.57396e-07,MATCH
+z_score_fd iii/50000/DtK_f3,stage_checks.csv,0.234117,0.234097,8.60674e-05,MATCH
+z_rb_fd iii/50000/DtK_f3,stage_checks.csv,0.215736,0.215723,6.04536e-05,MATCH
+z_steps iii/50000/DtK_f3,stage_checks.csv,0.254876,0.254885,3.44273e-05,MATCH
+z_flip_insert iii/50000/DtK_f3,stage_checks.csv,-0.167304,-0.167309,3.00554e-05,MATCH
+snr_fd iii/50000/DtK_f3,stage_checks.csv,8.35314,8.35316,2.68819e-06,MATCH
+row_status iii/50000/DtK_f3,stage_checks.csv,PASS,PASS,0,MATCH
+T_minus_T0,t0_choice.csv,8,8,0,MATCH
