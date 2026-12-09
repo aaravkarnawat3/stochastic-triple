@@ -1,3 +1,30 @@
+# Stochastic-Triple Gradients of Bulk-Silicon Ensemble Monte Carlo
+
+Research paper and code by Aarav Karnawat (October 2026).
+
+Ensemble Monte Carlo (EMC) simulations of electron transport are calibrated by tuning phonon
+scattering parameters until the simulated drift velocity matches measurements. That needs
+gradients of a simulated average, but Rees' self-scattering uses a random acceptance step, so
+automatic differentiation returns zero and finite differences are noisy. This project builds
+stochastic-triple gradient estimators for a bulk-silicon EMC with seven parameters (the acoustic
+deformation potential and six intervalley coupling constants), and compares them with a score
+function estimator and finite differences.
+
+## Contents
+
+| Path | What it is |
+|---|---|
+| `paper/Stochastic_Triples_Research_Paper.pdf` | The full paper |
+| `code/` | Julia simulator, gradient estimators, tests and analysis scripts |
+| `data/` | Canali et al. drift-velocity data and how it was digitised |
+| `outputs/` | Result CSVs, logs and the pre-registered rules |
+| `figures/`, `latex/` | Generated figures and tables |
+| `NOTES.md` | Design choices and deviations from the pre-registered rules |
+
+The sections below describe the code.
+
+---
+
 # Silicon EMC with stochastic-triple gradients
 
 This is the code for the coding stage of the paper *Stochastic-Triple Gradients of Bulk-Silicon
