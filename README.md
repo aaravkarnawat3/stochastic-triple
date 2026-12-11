@@ -1,6 +1,6 @@
 # Stochastic-Triple Gradients of Bulk-Silicon Ensemble Monte Carlo
 
-Research paper and code by Aarav Karnawat and Deeyan Bothra (October 2026).
+Research paper and code by Aarav Karnawat and Deeyan Bothra (November 2026).
 
 Ensemble Monte Carlo (EMC) simulations of electron transport are calibrated by tuning phonon
 scattering parameters until the simulated drift velocity matches measurements. That needs
