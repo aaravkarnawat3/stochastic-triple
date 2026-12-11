@@ -5,7 +5,7 @@
 # Run from the project root:
 #     julia -t <n> --project=code code/test/runtests.jl
 # The exit code is 1 if any test fails. Expect it to take a while: some tests simulate
-# millions of toy trajectories, and T15 starts Julia twice (1 and 10 threads).
+# millions of toy trajectories, and T15 starts Julia twice (1 and 10 threads). 
 
 const CODE = normpath(joinpath(@__DIR__, ".."))
 const ROOT = normpath(joinpath(CODE, ".."))
