@@ -9,7 +9,7 @@ automatic differentiation returns zero and finite differences are noisy. This pr
 stochastic-triple gradient estimators for a bulk-silicon EMC with seven parameters (the acoustic
 deformation potential and six intervalley coupling constants), and compares them with a score
 function estimator and finite differences.
-
+ 
 ## Contents
 
 | Path | What it is |
